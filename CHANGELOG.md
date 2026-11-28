@@ -1,3 +1,11 @@
+## Version 1.6.0
+- Added abilities for 143 new NPCs.
+- Added missing abilities for 15 existing NPCs.
+- Improved ability descriptions, icons, spell schools, and other details when the game client has limited information.
+- Updated the options page layout and spacing with modern dropdowns, keybind-style capture button, and color picker.
+- Fixed the options page sometimes appearing blank or showing white color swatches.
+- Removed the "Never" ability detail display option. Existing settings are migrated by unchecking all ability details.
+
 ## Version 1.5.2
 - Added abilities for NPCs in the Riverglades.
 

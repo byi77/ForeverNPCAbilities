@@ -1,0 +1,785 @@
+{
+  "45": {
+    "name": "War Stomp",
+    "school": 1,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": "Stunned",
+    "build": "1.60.1.70245"
+  },
+  "324": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "325": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "467": {
+    "name": "Thorns",
+    "school": 8,
+    "range": "30 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "905": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "945": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "1604": {
+    "name": "Dazed",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "1757": {
+    "name": "Sinister Strike",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "3147": {
+    "name": "Rend Flesh",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": "Bleeding",
+    "build": "1.60.1.70245"
+  },
+  "3242": {
+    "name": "Ravage",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": "Stunned",
+    "build": "1.60.1.70245"
+  },
+  "3604": {
+    "name": "Tendon Rip",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": "Snared",
+    "build": "1.60.1.70245"
+  },
+  "5242": {
+    "name": "Battle Shout",
+    "school": 1,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "6016": {
+    "name": "Pierce Armor",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "6063": {
+    "name": "Heal",
+    "school": 2,
+    "range": "40 yards ",
+    "cast_time": "3 seconds",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "6548": {
+    "name": "Rend",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": "Bleeding",
+    "build": "1.60.1.70245"
+  },
+  "7165": {
+    "name": "Battle Stance",
+    "school": 1,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "7367": {
+    "name": "Infected Bite",
+    "school": 8,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Disease",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "8078": {
+    "name": "Thunderclap",
+    "school": 8,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "8134": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "8198": {
+    "name": "Thunder Clap",
+    "school": 1,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "8362": {
+    "name": "Renew",
+    "school": 2,
+    "range": "40 yards ",
+    "cast_time": "2 seconds",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "8788": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "30 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "8873": {
+    "name": "Flame Breath",
+    "school": 4,
+    "range": "5 yards ",
+    "cast_time": "1.7 seconds",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "9080": {
+    "name": "Hamstring",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": "Snared",
+    "build": "1.60.1.70245"
+  },
+  "9128": {
+    "name": "Battle Shout",
+    "school": 1,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "9734": {
+    "name": "Holy Smite",
+    "school": 2,
+    "range": "40 yards ",
+    "cast_time": "2.5 seconds",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "10431": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "10432": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "11972": {
+    "name": "Shield Bash",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "11976": {
+    "name": "Strike",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "11977": {
+    "name": "Rend",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": "Bleeding",
+    "build": "1.60.1.70245"
+  },
+  "12024": {
+    "name": "Net",
+    "school": 1,
+    "range": "20 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": "Rooted",
+    "build": "1.60.1.70245"
+  },
+  "12054": {
+    "name": "Rend",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": "Bleeding",
+    "build": "1.60.1.70245"
+  },
+  "12057": {
+    "name": "Strike",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "12550": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "30 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "13005": {
+    "name": "Hammer of Justice",
+    "school": 2,
+    "range": "10 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": "Stunned",
+    "build": "1.60.1.70245"
+  },
+  "13376": {
+    "name": "Fire Shield",
+    "school": 4,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "13445": {
+    "name": "Rend",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": "Bleeding",
+    "build": "1.60.1.70245"
+  },
+  "13585": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "30 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "13730": {
+    "name": "Demoralizing Shout",
+    "school": 1,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "14099": {
+    "name": "Mighty Blow",
+    "school": 1,
+    "range": "10 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "14517": {
+    "name": "Crusader Strike",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "15284": {
+    "name": "Cleave",
+    "school": 1,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "15507": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "30 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "15716": {
+    "name": "Enrage",
+    "school": 1,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "16583": {
+    "name": "Shadow Shock",
+    "school": 32,
+    "range": "20 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "18399": {
+    "name": "Flamestrike",
+    "school": 4,
+    "range": "30 yards ",
+    "cast_time": "3 seconds",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "18944": {
+    "name": "Smash",
+    "school": 1,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "19514": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "30 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "20545": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "30 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "22120": {
+    "name": "Charge",
+    "school": 1,
+    "range": "8 - 25 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "23551": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "23552": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "23600": {
+    "name": "Piercing Howl",
+    "school": 1,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": "Snared",
+    "build": "1.60.1.70245"
+  },
+  "25020": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "30 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "26363": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "26364": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "26365": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "26366": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "26367": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "26369": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "26370": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "26545": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "27635": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "30 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "28820": {
+    "name": "Lightning Shield",
+    "school": 2,
+    "range": "50000 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "28821": {
+    "name": "Lightning Shield",
+    "school": 1,
+    "range": "0 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "432143": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "432144": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "432145": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "432146": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "432147": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "432148": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "432149": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "466739": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "30 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "470743": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "470744": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "470745": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "470746": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "470748": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "470749": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "470753": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "100 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "1213479": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "30 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "1229741": {
+    "name": "Camp Benefits",
+    "school": 1,
+    "range": "20 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "1270462": {
+    "name": "Lightning Shield",
+    "school": 8,
+    "range": "30 yards ",
+    "cast_time": "Instant",
+    "dispel_type": "Magic",
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "1280354": {
+    "name": "Holy Strike",
+    "school": 2,
+    "range": "5 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "1298503": {
+    "name": "Drain Blood",
+    "school": 1,
+    "range": "50 yards ",
+    "cast_time": "Channeled",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  },
+  "1316579": {
+    "name": "Shoot",
+    "school": 1,
+    "range": "50 yards ",
+    "cast_time": "Instant",
+    "dispel_type": null,
+    "mechanic": null,
+    "build": "1.60.1.70245"
+  }
+}

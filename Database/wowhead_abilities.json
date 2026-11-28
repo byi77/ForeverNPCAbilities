@@ -180,11 +180,16 @@
   "250657": [
     {
       "name": "Fire Shield",
-      "spellID": 13376
+      "spellID": 13376,
+      "schoolMask": 4,
+      "iconName": "spell_fire_immolation"
     },
     {
       "name": "Flamestrike",
-      "spellID": 18399
+      "spellID": 18399,
+      "schoolMask": 4,
+      "fallbackDescription": "Calls down a pillar of flame, burning all enemies in a selected area and inflicting additional damage every 2 sec. for 8 sec.",
+      "iconName": "spell_fire_selfdestruct"
     }
   ],
   "250927": [
@@ -194,13 +199,26 @@
     },
     {
       "name": "Ravage",
-      "spellID": 3242
+      "spellID": 3242,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 3 to an enemy, stunning it for 2 sec.",
+      "iconName": "ability_ghoulfrenzy"
     }
   ],
   "255829": [
     {
       "name": "Battle Shout",
-      "spellID": 9128
+      "spellID": 9128,
+      "schoolMask": 1,
+      "fallbackDescription": "Increases the melee attack power of nearby party members by 4 for 2 min.",
+      "iconName": "ability_warrior_battleshout"
+    },
+    {
+      "name": "Bloodlust",
+      "spellID": 21049,
+      "schoolMask": 8,
+      "fallbackDescription": "Increases an ally's attack speed by 30% for 30 sec.",
+      "iconName": "spell_nature_bloodlust"
     }
   ],
   "255890": [
@@ -221,7 +239,14 @@
       "spellID": 1326064
     }
   ],
-  "256418": [],
+  "256418": [
+    {
+      "name": "Camp Benefits",
+      "spellID": 1229741,
+      "schoolMask": 1,
+      "iconName": "inv_camelot_camping_campbenefits"
+    }
+  ],
   "256831": [],
   "256881": [
     {
@@ -230,11 +255,17 @@
     },
     {
       "name": "Mighty Blow",
-      "spellID": 14099
+      "spellID": 14099,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 25 to an enemy, knocking it back.",
+      "iconName": "inv_gauntlets_05"
     },
     {
       "name": "Piercing Howl",
-      "spellID": 23600
+      "spellID": 23600,
+      "schoolMask": 1,
+      "fallbackDescription": "Causes all enemies near the warrior to be dazed for 6 sec.",
+      "iconName": "spell_shadow_deathscream"
     }
   ],
   "256952": [
@@ -244,11 +275,17 @@
     },
     {
       "name": "Net",
-      "spellID": 12024
+      "spellID": 12024,
+      "schoolMask": 1,
+      "fallbackDescription": "Immobilizes an enemy for 5 sec.",
+      "iconName": "ability_ensnare"
     },
     {
       "name": "Piercing Howl",
-      "spellID": 23600
+      "spellID": 23600,
+      "schoolMask": 1,
+      "fallbackDescription": "Causes all enemies near the warrior to be dazed for 6 sec.",
+      "iconName": "spell_shadow_deathscream"
     }
   ],
   "257558": [],
@@ -259,17 +296,25 @@
     },
     {
       "name": "Rend",
-      "spellID": 11977
+      "spellID": 11977,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts Physical damage to an enemy every 3 sec. for 15 sec.",
+      "iconName": "ability_gouge"
     },
     {
       "name": "Strike",
-      "spellID": 11976
+      "spellID": 11976,
+      "schoolMask": 1,
+      "fallbackDescription": "Strikes at an enemy, inflicting weapon damage plus 5.",
+      "iconName": "ability_rogue_ambush"
     }
   ],
   "258023": [
     {
       "name": "Camp Benefits",
-      "spellID": 1229741
+      "spellID": 1229741,
+      "schoolMask": 1,
+      "iconName": "inv_camelot_camping_campbenefits"
     },
     {
       "name": "Dazed",
@@ -280,7 +325,10 @@
   "259158": [
     {
       "name": "Battle Shout",
-      "spellID": 5242
+      "spellID": 5242,
+      "schoolMask": 1,
+      "fallbackDescription": "The warrior shouts, increasing the melee attack power of all party or raid members within 20 yards by 24.  Lasts 3 min.",
+      "iconName": "ability_warrior_battleshout"
     },
     {
       "name": "Battle Stance",
@@ -308,7 +356,10 @@
     },
     {
       "name": "Ravage",
-      "spellID": 3242
+      "spellID": 3242,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 3 to an enemy, stunning it for 2 sec.",
+      "iconName": "ability_ghoulfrenzy"
     }
   ],
   "259431": [
@@ -352,11 +403,17 @@
     },
     {
       "name": "Smash",
-      "spellID": 18944
+      "spellID": 18944,
+      "schoolMask": 1,
+      "fallbackDescription": "Smashes the ground, inflicting 810 to 990 damage to nearby enemies.",
+      "iconName": "ability_smash"
     },
     {
       "name": "War Stomp",
-      "spellID": 45
+      "spellID": 45,
+      "schoolMask": 1,
+      "fallbackDescription": "Knocks nearby enemies back.",
+      "iconName": "ability_bullrush"
     },
     {
       "name": "Shoot",
@@ -410,7 +467,10 @@
   "263141": [
     {
       "name": "Flame Breath",
-      "spellID": 8873
+      "spellID": 8873,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflicts 5 Fire damage to enemies in a cone in front of the caster.",
+      "iconName": "spell_fire_fire"
     }
   ],
   "263315": [
@@ -420,11 +480,17 @@
     },
     {
       "name": "Pierce Armor",
-      "spellID": 6016
+      "spellID": 6016,
+      "schoolMask": 1,
+      "fallbackDescription": "Reduces an enemy's armor by 50% for 20 sec.",
+      "iconName": "spell_shadow_vampiricaura"
     },
     {
       "name": "Rend Flesh",
-      "spellID": 3147
+      "spellID": 3147,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts 1 damage to an enemy every 3 sec. for 12 sec.",
+      "iconName": "ability_ghoulfrenzy"
     }
   ],
   "263380": [
@@ -434,18 +500,34 @@
     },
     {
       "name": "Rend",
-      "spellID": 13445
+      "spellID": 13445,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts Physical damage to an enemy every 3 sec. for 15 sec.",
+      "iconName": "ability_gouge"
     },
     {
       "name": "Tendon Rip",
-      "spellID": 3604
+      "spellID": 3604,
+      "schoolMask": 1,
+      "fallbackDescription": "Reduces an enemy's movement speed by 71% for 8 sec.",
+      "iconName": "ability_criticalstrike"
     }
   ],
   "263384": [],
   "263615": [
     {
       "name": "Infected Bite",
-      "spellID": 7367
+      "spellID": 7367,
+      "schoolMask": 8,
+      "fallbackDescription": "Inflicts 15 Nature damage to an enemy every 10 sec. and increases the Physical damage it takes by 5 for 3 min.",
+      "iconName": "spell_shadow_callofbone"
+    },
+    {
+      "name": "Poison",
+      "spellID": 19448,
+      "schoolMask": 8,
+      "fallbackDescription": "Inflicts Nature damage to an enemy every 3 sec. for 30 sec.",
+      "iconName": "spell_nature_corrosivebreath"
     }
   ],
   "267307": [
@@ -541,15 +623,24 @@
     },
     {
       "name": "Heal",
-      "spellID": 6063
+      "spellID": 6063,
+      "schoolMask": 2,
+      "fallbackDescription": "Heal your target for 510 to 576.",
+      "iconName": "spell_holy_heal02"
     },
     {
       "name": "Holy Smite",
-      "spellID": 9734
+      "spellID": 9734,
+      "schoolMask": 2,
+      "fallbackDescription": "Smites an enemy, inflicting Holy damage.",
+      "iconName": "spell_holy_holysmite"
     },
     {
       "name": "Renew",
-      "spellID": 8362
+      "spellID": 8362,
+      "schoolMask": 2,
+      "fallbackDescription": "Heals an ally for 5 damage every 3 sec. for 20 sec.",
+      "iconName": "spell_holy_renew"
     }
   ],
   "274978": [
@@ -562,6 +653,3501 @@
     {
       "name": "Shadow Shock",
       "spellID": 16583
+    }
+  ],
+  "256797": [
+    {
+      "name": "Curse of Twilight",
+      "spellID": 1305819
+    }
+  ],
+  "679": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "1717": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "2255": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "2417": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "2453": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "2602": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "2720": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "3397": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "3924": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "3974": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "4665": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "4854": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "5237": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "5239": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "5473": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "5975": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "7034": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "7379": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "8202": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "8915": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "8977": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "9201": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "9604": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "9681": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "10602": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "11443": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "11683": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "257888": [
+    {
+      "name": "Bloodlust",
+      "spellID": 6742
+    }
+  ],
+  "249551": [
+    {
+      "name": "Blackthorne's Ward",
+      "spellID": 1326056
+    }
+  ],
+  "264508": [
+    {
+      "name": "Blackthorne's Ward",
+      "spellID": 1326056,
+      "schoolMask": 8,
+      "iconName": "ability_vehicle_shellshieldgenerator_green"
+    },
+    {
+      "name": "Wrath",
+      "spellID": 9739,
+      "schoolMask": 8,
+      "fallbackDescription": "Hurls a bolt of lightning at an enemy, inflicting Nature damage.",
+      "iconName": "spell_nature_lightning"
+    },
+    {
+      "name": "Sleep",
+      "spellID": 20989,
+      "schoolMask": 32,
+      "fallbackDescription": "Puts an enemy to sleep for up to 10 sec. Any damage caused will awaken the target. Only one target can be asleep at a time.",
+      "iconName": "spell_nature_sleep"
+    },
+    {
+      "name": "Moonfire",
+      "spellID": 24957,
+      "schoolMask": 64,
+      "fallbackDescription": "Burns the enemy for Arcane damage and inflicts additional damage over 12 sec.",
+      "iconName": "spell_nature_starfall"
+    },
+    {
+      "name": "Vigilant",
+      "spellID": 1326064,
+      "schoolMask": 1,
+      "iconName": "inv_torch_lit"
+    }
+  ],
+  "264570": [
+    {
+      "name": "Blackthorne's Ward",
+      "spellID": 1326056
+    }
+  ],
+  "267182": [
+    {
+      "name": "Blackthorne's Ward",
+      "spellID": 1326056
+    }
+  ],
+  "275173": [
+    {
+      "name": "Blackthorne's Ward",
+      "spellID": 1326056
+    }
+  ],
+  "275174": [
+    {
+      "name": "Blackthorne's Ward",
+      "spellID": 1326056
+    }
+  ],
+  "258968": [
+    {
+      "name": "Crushing Slam",
+      "spellID": 1282397,
+      "schoolMask": 1,
+      "iconName": "trade_engineering"
+    },
+    {
+      "name": "Mugg's Fury",
+      "spellID": 1282387,
+      "schoolMask": 1,
+      "fallbackDescription": "Successful melee attacks increase Mugg's attack speed by 0% until Mugg swaps to a new weapon.",
+      "iconName": "ability_fomor_boss_shout"
+    },
+    {
+      "name": "Set of Maces",
+      "spellID": 1282393,
+      "schoolMask": 1,
+      "fallbackDescription": "Mugg equips a set of two 1-handed maces, increasing his melee damage done by 20%.",
+      "iconName": "ability_rogue_blackjack"
+    },
+    {
+      "name": "Set of Mauls",
+      "spellID": 1282394,
+      "schoolMask": 1,
+      "fallbackDescription": "Mugg equips a set of two 2-handed mauls, increasing his melee damage done by 50%.",
+      "iconName": "ability_warrior_offensivestance"
+    }
+  ],
+  "247209": [
+    {
+      "name": "Chain Lightning",
+      "spellID": 1245324,
+      "schoolMask": 8,
+      "fallbackDescription": "Strikes an enemy with a lightning bolt that arcs to another nearby enemy. The spell affects up to 3 targets, inflicting greater Nature damage to each successive target.",
+      "iconName": "spell_nature_chainlightning"
+    },
+    {
+      "name": "Feral Spirit",
+      "spellID": 1245338,
+      "schoolMask": 1,
+      "fallbackDescription": "Summons two spirit wolves.",
+      "iconName": "spell_nature_spiritwolf"
+    },
+    {
+      "name": "Purge",
+      "spellID": 1245883,
+      "schoolMask": 1,
+      "fallbackDescription": "Stuns an enemy, preventing it from moving or taking action for 3 sec. Also removes one random buff from the affected enemy.",
+      "iconName": "spell_nature_purge"
+    },
+    {
+      "name": "Bloodlust",
+      "spellID": 1245940,
+      "schoolMask": 1,
+      "fallbackDescription": "Increases haste by 40%.",
+      "iconName": "spell_nature_bloodlust"
+    }
+  ],
+  "2415": [
+    {
+      "name": "Cone of Cold",
+      "spellID": 20828
+    }
+  ],
+  "16058": [
+    {
+      "name": "Cone of Cold",
+      "spellID": 20828
+    }
+  ],
+  "261968": [
+    {
+      "name": "Cone of Cold",
+      "spellID": 20828
+    }
+  ],
+  "258042": [
+    {
+      "name": "Bladestorm",
+      "spellID": 1307067
+    }
+  ],
+  "417": [
+    {
+      "name": "Demonic Brand",
+      "spellID": 1293697
+    }
+  ],
+  "1863": [
+    {
+      "name": "Demonic Brand",
+      "spellID": 1293697
+    }
+  ],
+  "185317": [
+    {
+      "name": "Demonic Brand",
+      "spellID": 1293697
+    }
+  ],
+  "15068": [
+    {
+      "name": "Claw",
+      "spellID": 24187
+    }
+  ],
+  "249493": [
+    {
+      "name": "Claw",
+      "spellID": 24187,
+      "schoolMask": 1,
+      "iconName": "ability_druid_rake"
+    },
+    {
+      "name": "Thrash",
+      "spellID": 3391,
+      "schoolMask": 1,
+      "fallbackDescription": "Gives the caster 2 extra attacks.",
+      "iconName": "ability_ghoulfrenzy"
+    },
+    {
+      "name": "Sneak",
+      "spellID": 22766,
+      "schoolMask": 1,
+      "fallbackDescription": "Puts the caster in stealth mode, but slows its movement by 50%. Lasts until cancelled.",
+      "iconName": "ability_stealth"
+    }
+  ],
+  "268231": [
+    {
+      "name": "Claw",
+      "spellID": 24187,
+      "schoolMask": 1,
+      "iconName": "ability_druid_rake"
+    },
+    {
+      "name": "Thrash",
+      "spellID": 3391,
+      "schoolMask": 1,
+      "fallbackDescription": "Gives the caster 2 extra attacks.",
+      "iconName": "ability_ghoulfrenzy"
+    }
+  ],
+  "4275": [
+    {
+      "name": "Deep Wound",
+      "spellID": 412609
+    }
+  ],
+  "5710": [
+    {
+      "name": "Deep Wound",
+      "spellID": 412609
+    }
+  ],
+  "8440": [
+    {
+      "name": "Deep Wound",
+      "spellID": 412609
+    }
+  ],
+  "10436": [
+    {
+      "name": "Deep Wound",
+      "spellID": 412609
+    }
+  ],
+  "10502": [
+    {
+      "name": "Deep Wound",
+      "spellID": 412609
+    }
+  ],
+  "10812": [
+    {
+      "name": "Deep Wound",
+      "spellID": 412609
+    }
+  ],
+  "14516": [
+    {
+      "name": "Deep Wound",
+      "spellID": 412609
+    }
+  ],
+  "4813": [
+    {
+      "name": "Deep Wound",
+      "spellID": 412609
+    }
+  ],
+  "10506": [
+    {
+      "name": "Deep Wound",
+      "spellID": 412609
+    }
+  ],
+  "258964": [
+    {
+      "name": "Deep Wound",
+      "spellID": 412609,
+      "schoolMask": 1,
+      "iconName": "ability_backstab"
+    },
+    {
+      "name": "Immolate",
+      "spellID": 348,
+      "schoolMask": 4,
+      "fallbackDescription": "Burns the enemy for [10.8 * (((1)))] Fire damage and then an additional 15 Fire damage over 15 sec.",
+      "iconName": "spell_fire_immolation"
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "spellID": 589,
+      "schoolMask": 32,
+      "fallbackDescription": "A word of darkness that causes 30 Shadow damage over 18 sec.",
+      "iconName": "spell_shadow_shadowwordpain"
+    },
+    {
+      "name": "Faerie Fire",
+      "spellID": 770,
+      "schoolMask": 8,
+      "fallbackDescription": "Decrease the armor of the target by 175 for 40 sec.  While affected, the target cannot stealth or turn invisible.",
+      "iconName": "spell_nature_faeriefire"
+    },
+    {
+      "name": "Curse of Weakness",
+      "spellID": 1108,
+      "schoolMask": 32,
+      "fallbackDescription": "Physical damage caused by the target is reduced by 7 for 2 min. Only one Curse per Warlock can be active on any one target.",
+      "iconName": "spell_shadow_curseofmannoroth"
+    },
+    {
+      "name": "Challenging Shout",
+      "spellID": 1161,
+      "schoolMask": 1,
+      "fallbackDescription": "Forces all nearby enemies within 10 yards to focus attacks on you for 6 sec.",
+      "iconName": "ability_bullrush"
+    },
+    {
+      "name": "Gouge",
+      "spellID": 1776,
+      "schoolMask": 1,
+      "fallbackDescription": "Causes 10 damage, stops your attack, and incapacitates the target for 4 sec.  The target must be facing you.  Any damage taken will break the effect.  Awards 1 combo point.",
+      "iconName": "ability_gouge"
+    },
+    {
+      "name": "Rake",
+      "spellID": 1823,
+      "schoolMask": 1,
+      "fallbackDescription": "Rake the target for 39 damage and an additional 78 damage over 9 sec.  Awards 1 combo point.",
+      "iconName": "ability_druid_disembowel"
+    },
+    {
+      "name": "Serpent Sting",
+      "spellID": 1978,
+      "schoolMask": 8,
+      "fallbackDescription": "Stings the target, causing 15 Nature damage over 15 sec.  Only one Sting per Hunter can be active on any one target.",
+      "iconName": "ability_hunter_quickshot"
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "spellID": 2767,
+      "schoolMask": 32,
+      "fallbackDescription": "A word of darkness that causes 288 Shadow damage over 18 sec.",
+      "iconName": "spell_shadow_shadowwordpain"
+    },
+    {
+      "name": "Deadly Poison II",
+      "spellID": 2819,
+      "schoolMask": 8,
+      "fallbackDescription": "Target takes 9 Nature damage every 3 seconds.",
+      "iconName": "ability_rogue_dualweild"
+    },
+    {
+      "name": "Touch of Weakness",
+      "spellID": 2943,
+      "schoolMask": 32,
+      "fallbackDescription": "The next melee attack against the caster will cause 8 Shadow damage and reduce the attacker's melee attack power by 43 for 2 min.",
+      "iconName": "spell_shadow_deadofnight"
+    },
+    {
+      "name": "Wing Clip",
+      "spellID": 2974,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts 5 damage and reduces the enemy target's movement speed by 50% for 10 sec.",
+      "iconName": "ability_rogue_trip"
+    },
+    {
+      "name": "Scorpid Sting",
+      "spellID": 3043,
+      "schoolMask": 8,
+      "fallbackDescription": "Stings the target, reducing the target's chance to hit with attacks by 2% for 20 sec. Only one Sting per Hunter can be active on any one target.",
+      "iconName": "ability_hunter_criticalshot"
+    },
+    {
+      "name": "Freezing Trap",
+      "spellID": 3355,
+      "schoolMask": 16,
+      "fallbackDescription": "Freeze your target for 10 sec.",
+      "iconName": "spell_frost_chainsofice"
+    },
+    {
+      "name": "Crippling Poison",
+      "spellID": 3409,
+      "schoolMask": 8,
+      "fallbackDescription": "Movement slowed by 50%.",
+      "iconName": "ability_poisonsting"
+    },
+    {
+      "name": "Concussive Shot",
+      "spellID": 5116,
+      "schoolMask": 64,
+      "fallbackDescription": "Dazes the target, slowing movement speed by 50% for 4 sec.",
+      "iconName": "spell_frost_stun"
+    },
+    {
+      "name": "Drain Mana",
+      "spellID": 5138,
+      "schoolMask": 32,
+      "fallbackDescription": "Transfers 44 Mana every 1 sec from the target to the caster. Lasts 5 sec.",
+      "iconName": "spell_shadow_siphonmana"
+    },
+    {
+      "name": "Entangling Roots",
+      "spellID": 5195,
+      "schoolMask": 8,
+      "fallbackDescription": "Roots the target in place and causes 72 Nature damage over 18 sec.  Damage caused may interrupt the effect.  You may [Overgrowth: have up to 3 target / only have 1 target] Rooted at a time.",
+      "iconName": "spell_nature_stranglevines"
+    },
+    {
+      "name": "Intimidating Shout",
+      "spellID": 5246,
+      "schoolMask": 1,
+      "fallbackDescription": "The warrior shouts, causing the targeted enemy to cower in fear.  Up to 5 enemies within 8 yds will flee in fear.  Lasts 8 sec.",
+      "iconName": "ability_golemthunderclap"
+    },
+    {
+      "name": "Howl of Terror",
+      "spellID": 5484,
+      "schoolMask": 32,
+      "fallbackDescription": "Howl, causing 5 enemies within 10 yds to flee in terror for 10 sec.  Damage caused may interrupt the effect.",
+      "iconName": "spell_shadow_deathscream"
+    },
+    {
+      "name": "Rend",
+      "spellID": 6547,
+      "schoolMask": 1,
+      "fallbackDescription": "Wounds the target causing them to bleed for 45 damage over 15 sec.",
+      "iconName": "ability_gouge"
+    },
+    {
+      "name": "Rend",
+      "spellID": 6548,
+      "schoolMask": 1,
+      "fallbackDescription": "Wounds the target causing them to bleed for 66 damage over 18 sec.",
+      "iconName": "ability_gouge"
+    },
+    {
+      "name": "Flame Shock",
+      "spellID": 8050,
+      "schoolMask": 4,
+      "fallbackDescription": "Instantly sears the target with fire, causing 29 Fire damage immediately and 28 Fire damage over 12 sec.",
+      "iconName": "spell_fire_flameshock"
+    },
+    {
+      "name": "Flame Shock",
+      "spellID": 8053,
+      "schoolMask": 4,
+      "fallbackDescription": "Instantly sears the target with fire, causing 101 Fire damage immediately and 96 Fire damage over 12 sec.",
+      "iconName": "spell_fire_flameshock"
+    },
+    {
+      "name": "Psychic Scream",
+      "spellID": 8122,
+      "schoolMask": 32,
+      "fallbackDescription": "The caster lets out a psychic scream, causing 2 enemies within 8 yards to flee for 8 sec.  Damage caused may interrupt the effect.",
+      "iconName": "spell_shadow_psychicscream"
+    },
+    {
+      "name": "Thunder Clap",
+      "spellID": 8205,
+      "schoolMask": 1,
+      "fallbackDescription": "Blasts nearby enemies with thunder, increasing the time between their attacks by 20% for 22 sec and doing 55 damage to them. Will affect up to 4 targets.",
+      "iconName": "spell_nature_thunderclap"
+    },
+    {
+      "name": "Sunder Armor",
+      "spellID": 8380,
+      "schoolMask": 1,
+      "fallbackDescription": "Sunders the target's armor, reducing it by 270 per Sunder Armor and causes a high amount of threat.  Can be applied up to 5 times.  Lasts 30 sec.",
+      "iconName": "ability_warrior_sunder"
+    },
+    {
+      "name": "Cone of Cold",
+      "spellID": 8492,
+      "schoolMask": 16,
+      "fallbackDescription": "Targets in a cone in front of the caster take (142.412 * 1) to (155.588 * 1)  Frost damage and are slowed by 40% for 6 sec. The first 4 targets hit by this cone are slowed by an additional 10% for an additional 3 sec.",
+      "iconName": "spell_frost_glacier"
+    },
+    {
+      "name": "Moonfire",
+      "spellID": 8924,
+      "schoolMask": 64,
+      "fallbackDescription": "Burns the enemy for 15 to 19 Arcane damage and then an additional 24 Arcane damage over 12 sec.",
+      "iconName": "spell_nature_starfall"
+    },
+    {
+      "name": "Demoralizing Roar",
+      "spellID": 9490,
+      "schoolMask": 1,
+      "fallbackDescription": "The druid roars, decreasing nearby enemies' melee attack power by 105.  Lasts 30 sec.",
+      "iconName": "ability_druid_demoralizingroar"
+    },
+    {
+      "name": "Rip",
+      "spellID": 9493,
+      "schoolMask": 1,
+      "fallbackDescription": "Finishing move that causes damage over time.  Damage increases per combo point and by your Attack Power:\n   1 point  : 111 damage over 12 sec.\n   2 points: 174 damage over 12 sec.\n   3 points: 237 damage over 12 sec.\n   4 points: 300 damage over 12 sec.\n   5 points: 363 damage over 12 sec.",
+      "iconName": "ability_ghoulfrenzy"
+    },
+    {
+      "name": "Demoralizing Roar",
+      "spellID": 9747,
+      "schoolMask": 1,
+      "fallbackDescription": "The druid roars, decreasing nearby enemies' melee attack power by 158.  Lasts 30 sec.",
+      "iconName": "ability_druid_demoralizingroar"
+    },
+    {
+      "name": "Rip",
+      "spellID": 9752,
+      "schoolMask": 1,
+      "fallbackDescription": "Finishing move that causes damage over time.  Damage increases per combo point and by your Attack Power:\n   1 point  : 155 damage over 12 sec.\n   2 points: 250 damage over 12 sec.\n   3 points: 344 damage over 12 sec.\n   4 points: 439 damage over 12 sec.\n   5 points: 534 damage over 12 sec.",
+      "iconName": "ability_ghoulfrenzy"
+    },
+    {
+      "name": "Flame Shock",
+      "spellID": 10447,
+      "schoolMask": 4,
+      "fallbackDescription": "Instantly sears the target with fire, causing 171 Fire damage immediately and 168 Fire damage over 12 sec.",
+      "iconName": "spell_fire_flameshock"
+    },
+    {
+      "name": "Starshards",
+      "spellID": 10797,
+      "schoolMask": 64,
+      "fallbackDescription": "Rains starshards down on the enemy target's head, causing 162 Arcane damage over 6 sec.",
+      "iconName": "spell_arcane_starfire"
+    },
+    {
+      "name": "Rupture",
+      "spellID": 11273,
+      "schoolMask": 1,
+      "fallbackDescription": "Finishing move that causes damage over time, increased by your Attack Power.  Lasts longer per combo point:\n   1 point  : [(18.96) * (4 + 0 / 2)] damage over [(8 + 0)] secs\n   2 points: [(21.92) * (5 + 0 / 2)] damage over [(10 + 0)] secs\n   3 points: [(24.88) * (6 + 0 / 2)] damage over [(12 + 0)] secs\n   4 points: [(27.84) * (7 + 0 / 2)] damage over [(14 + 0)] secs\n   5 points: [(30.8) * (8 + 0 / 2)] damage over [(16 + 0)] secs",
+      "iconName": "ability_rogue_rupture"
+    },
+    {
+      "name": "Gouge",
+      "spellID": 11285,
+      "schoolMask": 1,
+      "fallbackDescription": "Causes 55 damage, stops your attack, and incapacitates the target for 4 sec.  The target must be facing you.  Any damage taken will break the effect.  Awards 1 combo point.",
+      "iconName": "ability_gouge"
+    },
+    {
+      "name": "Deadly Poison III",
+      "spellID": 11353,
+      "schoolMask": 8,
+      "fallbackDescription": "Target takes 14 Nature damage every 3 seconds.",
+      "iconName": "ability_rogue_dualweild"
+    },
+    {
+      "name": "Demoralizing Shout",
+      "spellID": 11555,
+      "schoolMask": 1,
+      "fallbackDescription": "Reduces the melee attack power of all enemies within 10 yards by 161 for 45 sec.",
+      "iconName": "ability_warrior_warcry"
+    },
+    {
+      "name": "Rend",
+      "spellID": 11572,
+      "schoolMask": 1,
+      "fallbackDescription": "Wounds the target causing them to bleed for 98 damage over 21 sec.",
+      "iconName": "ability_gouge"
+    },
+    {
+      "name": "Frostbite",
+      "spellID": 12494,
+      "schoolMask": 16,
+      "iconName": "spell_frost_frostarmor"
+    },
+    {
+      "name": "Serpent Sting",
+      "spellID": 13551,
+      "schoolMask": 8,
+      "fallbackDescription": "Stings the target, causing 130 Nature damage over 15 sec.  Only one Sting per Hunter can be active on any one target.",
+      "iconName": "ability_hunter_quickshot"
+    },
+    {
+      "name": "Immolation Trap",
+      "spellID": 13797,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflict 21 Fire damage every 3 seconds.",
+      "iconName": "spell_fire_flameshock"
+    },
+    {
+      "name": "Frost Trap",
+      "spellID": 13810,
+      "schoolMask": 16,
+      "iconName": "spell_frost_frostnova"
+    },
+    {
+      "name": "Explosive Trap",
+      "spellID": 13812,
+      "schoolMask": 4,
+      "iconName": "spell_fire_selfdestruct"
+    },
+    {
+      "name": "Immolation Trap",
+      "spellID": 14299,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflict 68 Fire damage every 3 seconds.",
+      "iconName": "spell_fire_flameshock"
+    },
+    {
+      "name": "Explosive Trap",
+      "spellID": 14314,
+      "schoolMask": 4,
+      "iconName": "spell_fire_selfdestruct"
+    },
+    {
+      "name": "Hunter's Mark",
+      "spellID": 14323,
+      "schoolMask": 64,
+      "fallbackDescription": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 59.  In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible.  The target also appears on the mini-map.  Lasts for 2 min.",
+      "iconName": "ability_hunter_snipershot"
+    },
+    {
+      "name": "Hunter's Mark",
+      "spellID": 14324,
+      "schoolMask": 64,
+      "fallbackDescription": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 98.  In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible.  The target also appears on the mini-map.  Lasts for 2 min.",
+      "iconName": "ability_hunter_snipershot"
+    },
+    {
+      "name": "Holy Fire",
+      "spellID": 14914,
+      "schoolMask": 2,
+      "fallbackDescription": "Consumes the enemy in holy flames that cause 53 to 65 Holy damage and an additional 20 Holy damage over 10 sec.",
+      "iconName": "spell_holy_searinglight"
+    },
+    {
+      "name": "Shadow Weaving",
+      "spellID": 15258,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_blackplague"
+    },
+    {
+      "name": "Holy Fire",
+      "spellID": 15263,
+      "schoolMask": 2,
+      "fallbackDescription": "Consumes the enemy in holy flames that cause 80 to 98 Holy damage and an additional 30 Holy damage over 10 sec.",
+      "iconName": "spell_holy_searinglight"
+    },
+    {
+      "name": "Blackout",
+      "spellID": 15269,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_gathershadows"
+    },
+    {
+      "name": "Vampiric Embrace",
+      "spellID": 15286,
+      "schoolMask": 32,
+      "fallbackDescription": "Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect.",
+      "iconName": "spell_shadow_unsummonbuilding"
+    },
+    {
+      "name": "Hex of Weakness",
+      "spellID": 19281,
+      "schoolMask": 32,
+      "fallbackDescription": "Weakens the target enemy, reducing melee attack power by 57 and reducing the effectiveness of any healing by 20%. Lasts 2 min",
+      "iconName": "spell_shadow_fingerofdeath"
+    },
+    {
+      "name": "Entangling Roots",
+      "spellID": 19974,
+      "schoolMask": 8,
+      "fallbackDescription": "Roots the target in place and causes 45 Nature damage over 15 sec.  Damage caused may interrupt the effect.  Only useable outdoors.",
+      "iconName": "spell_nature_stranglevines"
+    },
+    {
+      "name": "Repentance",
+      "spellID": 20066,
+      "schoolMask": 2,
+      "fallbackDescription": "Puts the enemy target in a state of meditation, incapacitating them for up to 6 sec. Any damage caused will awaken the target. Only works against Humanoids.",
+      "iconName": "spell_holy_prayerofhealing"
+    },
+    {
+      "name": "Judgement of Wisdom",
+      "spellID": 20186,
+      "schoolMask": 2,
+      "fallbackDescription": "Attacks and spells used against the target have a chance of restoring 33 of the attacker's mana.",
+      "iconName": "spell_holy_righteousnessaura"
+    },
+    {
+      "name": "Judgement of the Crusader",
+      "spellID": 20301,
+      "schoolMask": 2,
+      "fallbackDescription": "Increases Holy damage taken by up to 92.",
+      "iconName": "spell_holy_holysmite"
+    },
+    {
+      "name": "Intimidating Shout",
+      "spellID": 20511,
+      "schoolMask": 1,
+      "iconName": "ability_golemthunderclap"
+    },
+    {
+      "name": "War Stomp",
+      "spellID": 20549,
+      "schoolMask": 1,
+      "fallbackDescription": "Stuns up to 5 enemies within 8 yds for 2 sec.",
+      "iconName": "ability_warstomp"
+    },
+    {
+      "name": "Poison",
+      "spellID": 21952,
+      "schoolMask": 8,
+      "fallbackDescription": "Poisons target for 13 Nature damage every 1 sec for 7 sec.",
+      "iconName": "spell_nature_corrosivebreath"
+    },
+    {
+      "name": "Forbearance",
+      "spellID": 25771,
+      "schoolMask": 2,
+      "iconName": "spell_holy_removecurse"
+    },
+    {
+      "name": "Lacerate",
+      "spellID": 414644,
+      "schoolMask": 1,
+      "fallbackDescription": "Lacerates the enemy target, making them bleed for 50 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
+      "iconName": "ability_druid_lacerate"
+    },
+    {
+      "name": "Bane of Havoc",
+      "spellID": 1225228,
+      "schoolMask": 1,
+      "fallbackDescription": "Afflicts the target for 5 min, causing 15% of all damage done by the Warlock to other targets to also be dealt to the cursed target. Bane of Havoc is limited to 1 target, and only one Bane per Warlock can be active on any one target.",
+      "iconName": "ability_warlock_baneofhavoc"
+    },
+    {
+      "name": "Hurricane",
+      "spellID": 1278965,
+      "schoolMask": 8,
+      "iconName": "spell_nature_cyclone"
+    },
+    {
+      "name": "Convert",
+      "spellID": 1280259,
+      "schoolMask": 32,
+      "fallbackDescription": "Nargurk binds the target's will to their own, controlling their actions for up to 20 sec or until the target's health is reduced to 50% of their maximum life.",
+      "iconName": "spell_shadow_mindtwisting"
+    },
+    {
+      "name": "Consecration",
+      "spellID": 1280353,
+      "schoolMask": 2,
+      "fallbackDescription": "Taking increased damage from Consecration.",
+      "iconName": "spell_holy_innerfire"
+    },
+    {
+      "name": "Shadow Bolt Volley",
+      "spellID": 1280356,
+      "schoolMask": 32,
+      "fallbackDescription": "Hurls missiles of dark magic, inflicting Shadow damage to nearby enemies.",
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Demonic Brand",
+      "spellID": 1293696,
+      "schoolMask": 36,
+      "iconName": "ability_demonhunter_chaoticimprint_fire"
+    },
+    {
+      "name": "Rock to the Face",
+      "spellID": 1309967,
+      "schoolMask": 1,
+      "fallbackDescription": "Bash the target in the face, causing 7 Physical damage every 2 sec for 20 sec.",
+      "iconName": "ability_warrior_bloodbath"
+    },
+    {
+      "name": "Curse of the Elements",
+      "spellID": 1311677,
+      "schoolMask": 32,
+      "fallbackDescription": "Curses the target for 5 min, reducing Magic resistances by 60 and increasing Magic damage taken by 8%. Only one Curse per Warlock can be active on any one target.",
+      "iconName": "warlock_curse_shadow"
+    },
+    {
+      "name": "Flamestrike",
+      "spellID": 1314281,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflicting Fire damage to all enemies within an area.",
+      "iconName": "spell_fire_selfdestruct"
+    },
+    {
+      "name": "Rake",
+      "spellID": 1824,
+      "schoolMask": 1,
+      "fallbackDescription": "Rake the target for 56 damage and an additional 96 damage over 9 sec.  Awards 1 combo point.",
+      "iconName": "ability_druid_disembowel"
+    },
+    {
+      "name": "Deadly Poison",
+      "spellID": 2818,
+      "schoolMask": 8,
+      "fallbackDescription": "Target takes 6 Nature damage every 3 seconds.",
+      "iconName": "ability_rogue_dualweild"
+    },
+    {
+      "name": "Chilled",
+      "spellID": 7321,
+      "schoolMask": 16,
+      "iconName": "spell_frost_frostarmor02"
+    },
+    {
+      "name": "Gouge",
+      "spellID": 8629,
+      "schoolMask": 1,
+      "fallbackDescription": "Causes 32 damage, stops your attack, and incapacitates the target for 4 sec.  The target must be facing you.  Any damage taken will break the effect.  Awards 1 combo point.",
+      "iconName": "ability_gouge"
+    },
+    {
+      "name": "Rupture",
+      "spellID": 8639,
+      "schoolMask": 1,
+      "fallbackDescription": "Finishing move that causes damage over time, increased by your Attack Power.  Lasts longer per combo point:\n   1 point  : [(8.78) * (4 + 0 / 2)] damage over [(8 + 0)] secs\n   2 points: [(10.56) * (5 + 0 / 2)] damage over [(10 + 0)] secs\n   3 points: [(12.34) * (6 + 0 / 2)] damage over [(12 + 0)] secs\n   4 points: [(14.12) * (7 + 0 / 2)] damage over [(14 + 0)] secs\n   5 points: [(15.9) * (8 + 0 / 2)] damage over [(16 + 0)] secs",
+      "iconName": "ability_rogue_rupture"
+    },
+    {
+      "name": "Demoralizing Shout",
+      "spellID": 11554,
+      "schoolMask": 1,
+      "fallbackDescription": "Reduces the melee attack power of all enemies within 10 yards by 112 for 45 sec.",
+      "iconName": "ability_warrior_warcry"
+    },
+    {
+      "name": "Bane of Agony",
+      "spellID": 11711,
+      "schoolMask": 32,
+      "fallbackDescription": "Afflicts the target with agony, causing 252 Shadow damage over 24 sec. This damage is dealt slowly at first, and builds up as the Bane reaches its full duration. Only one Bane per Warlock can be active on any one target.",
+      "iconName": "spell_shadow_curseofsargeras"
+    },
+    {
+      "name": "Mind Flay",
+      "spellID": 15407,
+      "schoolMask": 32,
+      "fallbackDescription": "Assault the target's mind with Shadow energy, causing 63 Shadow damage over 3 sec  and slowing their movement speed by 50%.",
+      "iconName": "spell_shadow_siphonmana"
+    },
+    {
+      "name": "Scatter Shot",
+      "spellID": 19503,
+      "schoolMask": 1,
+      "fallbackDescription": "A short-range shot that deals 50% weapon damage and disorients the target for 4 sec.  Any damage caused will remove the effect.  Turns off your attack when used.",
+      "iconName": "ability_golemstormbolt"
+    },
+    {
+      "name": "Feral Charge",
+      "spellID": 19675,
+      "schoolMask": 1,
+      "iconName": "ability_hunter_pet_bear"
+    },
+    {
+      "name": "Judgement of Fury",
+      "spellID": 20232,
+      "schoolMask": 2,
+      "fallbackDescription": "Taunts the target to attack you.",
+      "iconName": "spell_holy_retributionaura"
+    },
+    {
+      "name": "Arcane Blast",
+      "spellID": 400573,
+      "schoolMask": 64,
+      "fallbackDescription": "Blasts the target with energy, dealing Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec.",
+      "iconName": "spell_arcane_blast"
+    },
+    {
+      "name": "Vindication",
+      "spellID": 440667,
+      "schoolMask": 2,
+      "fallbackDescription": "Reduces the target's attack Power reduced by 6.",
+      "iconName": "spell_holy_vindication"
+    },
+    {
+      "name": "Wrack",
+      "spellID": 1316697,
+      "schoolMask": 32,
+      "fallbackDescription": "Tears the target apart from within for 6 sec, inflicting 60 Shadow damage every 1 sec. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage 100% faster.",
+      "iconName": "ability_deathknight_hemorrhagicfever"
+    },
+    {
+      "name": "Lacerate",
+      "spellID": 1328617,
+      "schoolMask": 1,
+      "fallbackDescription": "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
+      "iconName": "ability_druid_lacerate"
+    }
+  ],
+  "246017": [
+    {
+      "name": "Arcing Smash",
+      "spellID": 16169,
+      "schoolMask": 1,
+      "fallbackDescription": "Lashes out in a vicious arc, inflicting normal damage plus 5 to enemies in a cone in front of the caster.",
+      "iconName": "ability_warrior_cleave"
+    },
+    {
+      "name": "Arcane Explosion",
+      "spellID": 1241325,
+      "schoolMask": 64,
+      "fallbackDescription": "Sends out a blast wave of magic, inflicting 15 Arcane damage to nearby enemies.",
+      "iconName": "spell_nature_wispsplode"
+    },
+    {
+      "name": "Malfunction",
+      "spellID": 1241329,
+      "schoolMask": 64,
+      "fallbackDescription": "A malfunction has occurred. Every 2s arcane energy is released dealing damage to players in a nearby area.",
+      "iconName": "spell_arcane_blast"
+    }
+  ],
+  "247032": [
+    {
+      "name": "Shadow Bolt Volley",
+      "spellID": 17228,
+      "schoolMask": 32,
+      "fallbackDescription": "Hurls missiles of dark magic, inflicting Shadow damage to nearby enemies.",
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Raise Dead",
+      "spellID": 1303266,
+      "schoolMask": 1,
+      "iconName": "spell_shadow_raisedead"
+    },
+    {
+      "name": "Curse of Thorns",
+      "spellID": 1304473,
+      "schoolMask": 32,
+      "fallbackDescription": "Curses an enemy for 3 min, giving it 50% chance to take 19 to 41 damage on attack.",
+      "iconName": "spell_shadow_antishadow"
+    }
+  ],
+  "247206": [
+    {
+      "name": "Improved Shadowbolt",
+      "spellID": 1243064,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Improvised Shadowbolt",
+      "spellID": 1243067,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Impressive Shadowbolt",
+      "spellID": 1243068,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Impractical Shadowbolt",
+      "spellID": 1243070,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Impossible Shadowbolt",
+      "spellID": 1243071,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Imprecise Shadowbolt",
+      "spellID": 1243072,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Impure Shadowbolt",
+      "spellID": 1243073,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Important Shadowbolt",
+      "spellID": 1243074,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Implausible Shadowbolt",
+      "spellID": 1243076,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Imperfect Shadowbolt",
+      "spellID": 1243077,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Impatient Shadowbolt",
+      "spellID": 1243079,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Impeccable Shadowbolt",
+      "spellID": 1243080,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Impalpable Shadowbolt",
+      "spellID": 1243081,
+      "schoolMask": 32,
+      "fallbackDescription": "Inflicts 30 Shadow damage to the current enemy target.",
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Impotent Shadowbolt",
+      "spellID": 1243082,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Impish Shadowbolt",
+      "spellID": 1243083,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Impetuous Shadowbolt",
+      "spellID": 1243084,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Impassioned Shadowbolt",
+      "spellID": 1243088,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Improper Shadowbolt",
+      "spellID": 1243089,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Imperiling Shadowbolt",
+      "spellID": 1243090,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Imps!!",
+      "spellID": 1243312,
+      "schoolMask": 1,
+      "iconName": "inv_imp3_purple"
+    }
+  ],
+  "249225": [
+    {
+      "name": "Thrash",
+      "spellID": 3391,
+      "schoolMask": 1,
+      "fallbackDescription": "Gives the caster 2 extra attacks.",
+      "iconName": "ability_ghoulfrenzy"
+    },
+    {
+      "name": "Blood Howl",
+      "spellID": 448107,
+      "schoolMask": 1,
+      "fallbackDescription": "Increases the Physical damage taken by nearby enemies by 5 for 15 sec.",
+      "iconName": "spell_shadow_lifedrain"
+    }
+  ],
+  "256629": [
+    {
+      "name": "Healing Wave",
+      "spellID": 11986,
+      "schoolMask": 8,
+      "fallbackDescription": "Calls upon Nature magic to heal an ally.",
+      "iconName": "spell_nature_magicimmunity"
+    }
+  ],
+  "258966": [
+    {
+      "name": "Knockdown",
+      "spellID": 11428,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts 60 to 80 damage to an enemy, stunning it for 2 sec.",
+      "iconName": "ability_golemthunderclap"
+    },
+    {
+      "name": "Bloodlust",
+      "spellID": 21049,
+      "schoolMask": 8,
+      "fallbackDescription": "Increases an ally's attack speed by 30% for 30 sec.",
+      "iconName": "spell_nature_bloodlust"
+    },
+    {
+      "name": "Force Compliance",
+      "spellID": 1280085,
+      "schoolMask": 1,
+      "fallbackDescription": "Calls nearby Redridge Prisoners to assist the caster.",
+      "iconName": "ability_hunter_killcommand"
+    }
+  ],
+  "259056": [
+    {
+      "name": "Strike",
+      "spellID": 11976,
+      "schoolMask": 1,
+      "fallbackDescription": "Strikes at an enemy, inflicting weapon damage plus 5.",
+      "iconName": "ability_rogue_ambush"
+    },
+    {
+      "name": "Demoralizing Shout",
+      "spellID": 13730,
+      "schoolMask": 1,
+      "fallbackDescription": "Reduces the melee attack power of nearby enemies by 10 for 30 sec.",
+      "iconName": "ability_warrior_warcry"
+    }
+  ],
+  "261809": [
+    {
+      "name": "Powerful Slam",
+      "spellID": 1290463,
+      "schoolMask": 1,
+      "fallbackDescription": "Nanaya slams the ground, causing a powerful shockwave that stuns enemies within 15 yds for 2 sec.",
+      "iconName": "spell_frost_stun"
+    },
+    {
+      "name": "Sonic Screech",
+      "spellID": 1290464,
+      "schoolMask": 1,
+      "fallbackDescription": "A Sonic Shockwave that deals 35 Physical damage to all enemies in its path.",
+      "iconName": "ability_vehicle_sonicshockwave"
+    },
+    {
+      "name": "Energize",
+      "spellID": 1290506,
+      "schoolMask": 1,
+      "iconName": "inv_misc_qirajicrystal_02"
+    },
+    {
+      "name": "Energize",
+      "spellID": 1290507,
+      "schoolMask": 1,
+      "iconName": "inv_misc_qirajicrystal_04"
+    },
+    {
+      "name": "Energize",
+      "spellID": 1290508,
+      "schoolMask": 1,
+      "iconName": "inv_misc_qirajicrystal_03"
+    },
+    {
+      "name": "Energize",
+      "spellID": 1290509,
+      "schoolMask": 1,
+      "iconName": "inv_misc_qirajicrystal_01"
+    },
+    {
+      "name": "Energized",
+      "spellID": 1290510,
+      "schoolMask": 4,
+      "iconName": "inv_misc_qirajicrystal_02"
+    },
+    {
+      "name": "Energized",
+      "spellID": 1290511,
+      "schoolMask": 4,
+      "iconName": "inv_misc_qirajicrystal_04"
+    },
+    {
+      "name": "Energized",
+      "spellID": 1290512,
+      "schoolMask": 4,
+      "iconName": "inv_misc_qirajicrystal_03"
+    },
+    {
+      "name": "Energized",
+      "spellID": 1290513,
+      "schoolMask": 4,
+      "iconName": "inv_misc_qirajicrystal_01"
+    },
+    {
+      "name": "Blizzard",
+      "spellID": 1291167,
+      "schoolMask": 16,
+      "fallbackDescription": "The caster calls down a blizzard that lasts for until canceled that inflicts 12 Frost damage every 3 sec to all enemies in the area and reduces their movement speed by 50%.",
+      "iconName": "spell_frost_icestorm"
+    },
+    {
+      "name": "Blizzard",
+      "spellID": 1291168,
+      "schoolMask": 16,
+      "fallbackDescription": "The caster calls down a blizzard that lasts for until canceled that inflicts 12 Frost damage every 3 sec to all enemies in the area and reduces their movement speed by 50%.",
+      "iconName": "spell_frost_icestorm"
+    },
+    {
+      "name": "Blast Wave",
+      "spellID": 1291176,
+      "schoolMask": 4,
+      "fallbackDescription": "Unleashes a wave of flame, inflicting Fire damage to nearby enemies and reducing their movement speed for 2 sec.",
+      "iconName": "spell_holy_excorcism_02"
+    },
+    {
+      "name": "Poison Cloud",
+      "spellID": 1291274,
+      "schoolMask": 1,
+      "iconName": "spell_nature_abolishmagic"
+    },
+    {
+      "name": "Poison",
+      "spellID": 1291301,
+      "schoolMask": 8,
+      "iconName": "inv_ability_poison_groundstate"
+    },
+    {
+      "name": "Chain Lightning",
+      "spellID": 1291380,
+      "schoolMask": 8,
+      "fallbackDescription": "Hurls a lightning bolt at the enemy, dealing 20 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 10%. Affects 5 total targets.",
+      "iconName": "spell_nature_chainlightning"
+    }
+  ],
+  "263742": [
+    {
+      "name": "Thrash",
+      "spellID": 1290533,
+      "schoolMask": 1,
+      "fallbackDescription": "Gives the caster 2 extra attacks.",
+      "iconName": "ability_ghoulfrenzy"
+    }
+  ],
+  "269127": [
+    {
+      "name": "Camp Benefits",
+      "spellID": 1229741,
+      "schoolMask": 1,
+      "iconName": "inv_camelot_camping_campbenefits"
+    }
+  ],
+  "270094": [
+    {
+      "name": "Lizard Bolt",
+      "spellID": 5401,
+      "schoolMask": 8,
+      "fallbackDescription": "Inflicts 8 to 12 Nature damage to an enemy.",
+      "iconName": "spell_nature_lightning"
+    },
+    {
+      "name": "Head Butt",
+      "spellID": 6730,
+      "schoolMask": 1,
+      "fallbackDescription": "Stuns an enemy, rendering it unable to move or attack for 2 sec.",
+      "iconName": "inv_gauntlets_05"
+    }
+  ],
+  "270451": [
+    {
+      "name": "Blast Wave",
+      "spellID": 22424,
+      "schoolMask": 4,
+      "fallbackDescription": "Unleashes a wave of flame, inflicting Fire damage to nearby enemies and reducing their movement speed for 6 sec.",
+      "iconName": "spell_holy_excorcism_02"
+    },
+    {
+      "name": "Flamestrike",
+      "spellID": 24612,
+      "schoolMask": 4,
+      "fallbackDescription": "Calls down a pillar of flame, burning all enemies in a selected area and inflicting additional damage every 2 sec. for 8 sec.",
+      "iconName": "spell_fire_selfdestruct"
+    },
+    {
+      "name": "Fire Blast",
+      "spellID": 25028,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflicts Fire damage to an enemy.",
+      "iconName": "spell_fire_fireball"
+    }
+  ],
+  "272260": [
+    {
+      "name": "Poison",
+      "spellID": 744,
+      "schoolMask": 8,
+      "fallbackDescription": "Inflicts Nature damage to an enemy every 3 sec. for 30 sec.",
+      "iconName": "spell_nature_corrosivebreath"
+    },
+    {
+      "name": "Backstab",
+      "spellID": 2589,
+      "schoolMask": 1,
+      "fallbackDescription": "Backstab the target, causing 150% weapon damage plus 20 to the target.  Must be behind the target.  Requires a dagger in the main hand.  Awards 1 combo point.",
+      "iconName": "ability_backstab"
+    },
+    {
+      "name": "Slowing Poison",
+      "spellID": 7992,
+      "schoolMask": 8,
+      "fallbackDescription": "Increases the time between an enemy's attacks by 25% and slows its movement by 30% for 25 sec.",
+      "iconName": "spell_nature_slowpoison"
+    }
+  ],
+  "253394": [
+    {
+      "name": "Cleave",
+      "spellID": 11427,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 10 to an enemy and its nearest allies, affecting up to 3 targets.",
+      "iconName": "ability_warrior_cleave"
+    },
+    {
+      "name": "Rend",
+      "spellID": 13445,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts Physical damage to an enemy every 3 sec. for 15 sec.",
+      "iconName": "ability_gouge"
+    },
+    {
+      "name": "Poison Bolt",
+      "spellID": 25811,
+      "schoolMask": 8,
+      "fallbackDescription": "Shoots poison at an enemy, inflicting Nature damage, then additional damage every 5 sec. for 10 sec.",
+      "iconName": "spell_nature_corrosivebreath"
+    },
+    {
+      "name": "Corroding Spit",
+      "spellID": 1266240,
+      "schoolMask": 1,
+      "fallbackDescription": "Spit corrosive acid at an enemy, reducing its armor by 0 per stack. Can be applied up to 5 times. Lasts 20 sec.",
+      "iconName": "spell_nature_acid_01"
+    },
+    {
+      "name": "Dazed",
+      "spellID": 1604
+    }
+  ],
+  "235903": [
+    {
+      "name": "Camp Benefits",
+      "spellID": 1229741,
+      "schoolMask": 1,
+      "iconName": "inv_camelot_camping_campbenefits"
+    }
+  ],
+  "236573": [
+    {
+      "name": "Entangling Roots",
+      "spellID": 12747,
+      "schoolMask": 8,
+      "fallbackDescription": "Entangles an enemy in roots, inflicting Nature damage every 3 sec. and immobilizing it for up to 10 sec.",
+      "iconName": "spell_nature_stranglevines"
+    },
+    {
+      "name": "Strike",
+      "spellID": 13584,
+      "schoolMask": 1,
+      "fallbackDescription": "Strikes at an enemy, inflicting normal damage plus 5.",
+      "iconName": "ability_rogue_ambush"
+    }
+  ],
+  "236874": [
+    {
+      "name": "Rend",
+      "spellID": 11977,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts Physical damage to an enemy every 3 sec. for 15 sec.",
+      "iconName": "ability_gouge"
+    }
+  ],
+  "239831": [
+    {
+      "name": "Sonic Burst",
+      "spellID": 8281,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 3 on nearby enemies, preventing them from spellcasting for 10 sec.",
+      "iconName": "spell_shadow_teleport"
+    },
+    {
+      "name": "Aqua Jet",
+      "spellID": 13586,
+      "schoolMask": 16,
+      "fallbackDescription": "Sprays water in all directions, inflicting Frost damage to nearby enemies and knocking them back.",
+      "iconName": "spell_frost_chillingblast"
+    },
+    {
+      "name": "Camp Benefits",
+      "spellID": 1229741,
+      "schoolMask": 1,
+      "iconName": "inv_camelot_camping_campbenefits"
+    }
+  ],
+  "239939": [
+    {
+      "name": "Chilled",
+      "spellID": 6136,
+      "schoolMask": 16,
+      "fallbackDescription": "Movement slowed by 30% and time between attacks increased by 25%.",
+      "iconName": "spell_frost_frostarmor02"
+    },
+    {
+      "name": "Frostbolt",
+      "spellID": 9672,
+      "schoolMask": 16,
+      "fallbackDescription": "Inflicts Frost damage to an enemy and reduces its movement speed for 4 sec.",
+      "iconName": "spell_frost_frostbolt02"
+    },
+    {
+      "name": "Frost Nova",
+      "spellID": 11831,
+      "schoolMask": 16,
+      "fallbackDescription": "Inflicts Frost damage to nearby enemies, immobilizing them for up to 8 sec.",
+      "iconName": "spell_frost_frostnova"
+    },
+    {
+      "name": "Frost Armor",
+      "spellID": 12544,
+      "schoolMask": 16,
+      "fallbackDescription": "Encases the caster in a layer of frost that lasts 30 min. The thick ice increases armor by 12, slows melee attackers' movement to 25%, and increases the time between their attacks by 30%.",
+      "iconName": "spell_frost_frostarmor02"
+    }
+  ],
+  "239942": [
+    {
+      "name": "Explosive Shot",
+      "spellID": 15495,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflicts weapon damage and 100 additional Fire damage to an enemy and any of its nearby allies.",
+      "iconName": "spell_fire_fireball02"
+    },
+    {
+      "name": "Shoot",
+      "spellID": 15547,
+      "schoolMask": 1,
+      "fallbackDescription": "Shoots at an enemy, inflicting Physical damage.",
+      "iconName": "ability_marksmanship"
+    },
+    {
+      "name": "Forked Lightning",
+      "spellID": 20299,
+      "schoolMask": 8,
+      "fallbackDescription": "Inflicts Nature damage to enemies in a cone in front of the caster.",
+      "iconName": "spell_nature_chainlightning"
+    }
+  ],
+  "244530": [
+    {
+      "name": "Ravage",
+      "spellID": 3242,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 3 to an enemy, stunning it for 2 sec.",
+      "iconName": "ability_ghoulfrenzy"
+    },
+    {
+      "name": "Enrage",
+      "spellID": 8599,
+      "schoolMask": 1,
+      "iconName": "spell_shadow_unholyfrenzy"
+    }
+  ],
+  "245999": [
+    {
+      "name": "Arcane Bolt",
+      "spellID": 1240682,
+      "schoolMask": 64,
+      "fallbackDescription": "Hurls a magical bolt at an enemy, inflicting Arcane damage.",
+      "iconName": "spell_arcane_starfire"
+    },
+    {
+      "name": "Focal Blast",
+      "spellID": 1241501,
+      "schoolMask": 64,
+      "fallbackDescription": "Channels energy forward dealing damage to any targets caught within the blast.",
+      "iconName": "ability_mage_arcanesurge"
+    },
+    {
+      "name": "Focal Blast",
+      "spellID": 1241514,
+      "schoolMask": 64,
+      "iconName": "ability_mage_arcanesurge"
+    },
+    {
+      "name": "Reflection Field",
+      "spellID": 1303458,
+      "schoolMask": 1,
+      "fallbackDescription": "Reflects 100% of harmful spells against nearby allies for until canceled.",
+      "iconName": "ability_warrior_shieldreflection"
+    }
+  ],
+  "246003": [
+    {
+      "name": "Trample",
+      "spellID": 1240687,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 15 to nearby enemies.",
+      "iconName": "spell_nature_natureswrath"
+    },
+    {
+      "name": "Entangle",
+      "spellID": 1240688,
+      "schoolMask": 8,
+      "fallbackDescription": "Entangles nearby enemies in roots, inflicting Nature damage every 3 sec. and immobilizing them for up to 6 sec.",
+      "iconName": "spell_nature_stranglevines"
+    },
+    {
+      "name": "Fel Timbers",
+      "spellID": 1240692,
+      "schoolMask": 32,
+      "fallbackDescription": "The Fel Ancient sends noxious vines toward an enemy, inflicting 25 Nature damage to enemies within 5 yds and creating poisonous fumes at the location that deal 10 to 11 Nature damage every 1 sec for 10 sec.",
+      "iconName": "ability_smash"
+    },
+    {
+      "name": "Fel Timbers",
+      "spellID": 1240694,
+      "schoolMask": 12,
+      "iconName": "inv_ember_fel"
+    }
+  ],
+  "246016": [
+    {
+      "name": "Silence",
+      "spellID": 8988,
+      "schoolMask": 8,
+      "fallbackDescription": "Silences nearby enemies, preventing them from casting spells for 10 sec.",
+      "iconName": "spell_holy_silence"
+    },
+    {
+      "name": "Manamorph",
+      "spellID": 1240869,
+      "schoolMask": 1,
+      "fallbackDescription": "Transforms an enemy into an animal, forcing it to wander around for up to 8 sec. While wandering, the polymorph cannot attack or cast spells.",
+      "iconName": "spell_nature_wispsplode"
+    },
+    {
+      "name": "Summon Manaling",
+      "spellID": 1304455,
+      "schoolMask": 64,
+      "iconName": "spell_holy_mindsooth"
+    }
+  ],
+  "246020": [
+    {
+      "name": "Arcane Bolt",
+      "spellID": 1241506,
+      "schoolMask": 64,
+      "fallbackDescription": "Inflicts 17 Arcane damage to an enemy.",
+      "iconName": "spell_nature_starfall"
+    },
+    {
+      "name": "Bounding Mana",
+      "spellID": 1241515,
+      "schoolMask": 64,
+      "fallbackDescription": "Launches a mana infused orb toward a random player that travels out and returns to its origin. Players hit are inflicted with 300 Arcane damage.",
+      "iconName": "ability_mage_netherwindpresence"
+    },
+    {
+      "name": "Bounding Mana",
+      "spellID": 1241523,
+      "schoolMask": 64,
+      "fallbackDescription": "Launches a mana infused orb toward a random player that travels out and returns to its origin. Players hit are inflicted with 300 Arcane damage.",
+      "iconName": "ability_mage_netherwindpresence"
+    },
+    {
+      "name": "Slow",
+      "spellID": 1303350,
+      "schoolMask": 64,
+      "fallbackDescription": "Increases the time between nearby enemies' attacks by 30% and slows their movement and casting speed by 70% for 3 sec.",
+      "iconName": "spell_nature_slow"
+    },
+    {
+      "name": "Mass Polymorph",
+      "spellID": 1303598,
+      "schoolMask": 1,
+      "fallbackDescription": "Transforms nearby enemies into an animal, forcing it to wander around for up to 8 sec. While wandering, they cannot attack or cast spells.",
+      "iconName": "spell_nature_doublepolymorph2"
+    },
+    {
+      "name": "Evocation",
+      "spellID": 1303599,
+      "schoolMask": 64,
+      "fallbackDescription": "While channeling this spell, your mana regenerates at an accelerated rate.",
+      "iconName": "spell_nature_purge"
+    },
+    {
+      "name": "Arcane Explosion",
+      "spellID": 1304398,
+      "schoolMask": 64,
+      "fallbackDescription": "Sends out a blast wave of magic, inflicting 10 Arcane damage to nearby enemies.",
+      "iconName": "spell_nature_wispsplode"
+    }
+  ],
+  "247001": [
+    {
+      "name": "Reflection Field",
+      "spellID": 1303458,
+      "schoolMask": 1,
+      "fallbackDescription": "Reflects 100% of harmful spells against nearby allies for until canceled.",
+      "iconName": "ability_warrior_shieldreflection"
+    },
+    {
+      "name": "Mana Leak",
+      "spellID": 1303503,
+      "schoolMask": 1,
+      "fallbackDescription": "Expels the remaining mana in an elemental to an area that restores 8 mana every 1 sec to nearby creatures.",
+      "iconName": "inv_elemental_mote_mana"
+    }
+  ],
+  "247126": [
+    {
+      "name": "Thrash",
+      "spellID": 3391,
+      "schoolMask": 1,
+      "fallbackDescription": "Gives the caster 2 extra attacks.",
+      "iconName": "ability_ghoulfrenzy"
+    },
+    {
+      "name": "Disarm",
+      "spellID": 6713,
+      "schoolMask": 1,
+      "fallbackDescription": "Disarms an enemy, forcing it to stop wielding its weapon for 6 sec.",
+      "iconName": "ability_warrior_disarm"
+    },
+    {
+      "name": "Strike",
+      "spellID": 12057,
+      "schoolMask": 1,
+      "fallbackDescription": "Strikes at an enemy, inflicting weapon damage plus 8.",
+      "iconName": "ability_rogue_ambush"
+    },
+    {
+      "name": "Unholy Frenzy",
+      "spellID": 1303264,
+      "schoolMask": 8,
+      "fallbackDescription": "Increases an ally's attack speed by 75% for 20 sec, but also inflicts 2 Nature damage to that ally every 2 sec.",
+      "iconName": "spell_shadow_unholyfrenzy"
+    },
+    {
+      "name": "Raise Dead",
+      "spellID": 1303266,
+      "schoolMask": 1,
+      "iconName": "spell_shadow_raisedead"
+    }
+  ],
+  "247195": [
+    {
+      "name": "Summon Player",
+      "spellID": 25104,
+      "schoolMask": 1,
+      "fallbackDescription": "Summons an enemy player.",
+      "iconName": "temp"
+    },
+    {
+      "name": "Intimidating Roar",
+      "spellID": 1242884,
+      "schoolMask": 1,
+      "fallbackDescription": "Roars at an enemy, paralyzing it with terror for 8 sec and causing all other nearby enemies to flee in fear.",
+      "iconName": "ability_golemthunderclap"
+    },
+    {
+      "name": "Maul",
+      "spellID": 1242907,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts 25% Physical damage to the current enemy target.",
+      "iconName": "trade_engineering"
+    },
+    {
+      "name": "Writhing Mass",
+      "spellID": 1302780,
+      "schoolMask": 1,
+      "fallbackDescription": "A mass of creatures writhes within Withermaw's flesh, summoning a Flesh Maggot every 2.5 sec.",
+      "iconName": "achievement_halloween_worms_01"
+    },
+    {
+      "name": "Writhing Mass",
+      "spellID": 1302783,
+      "schoolMask": 1,
+      "iconName": "achievement_halloween_worms_01"
+    }
+  ],
+  "247198": [
+    {
+      "name": "Trample",
+      "spellID": 5568,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 8 to nearby enemies.",
+      "iconName": "spell_nature_natureswrath"
+    },
+    {
+      "name": "Stomp",
+      "spellID": 1244416,
+      "schoolMask": 1,
+      "fallbackDescription": "Deals 20 Physical damage to all players within 0, stunning them for 2 sec.",
+      "iconName": "ability_warstomp"
+    },
+    {
+      "name": "Profane Bulwark",
+      "spellID": 1277406,
+      "schoolMask": 1,
+      "fallbackDescription": "The Satyr's rituals empower Bonesnout, reducing incoming damage by 25% per stack.",
+      "iconName": "inv_jewelcrafting_crimsonboar"
+    }
+  ],
+  "247231": [
+    {
+      "name": "Devour",
+      "spellID": 1247169,
+      "schoolMask": 1,
+      "fallbackDescription": "Immune to damage from all sources.",
+      "iconName": "spell_nature_elementalabsorption"
+    },
+    {
+      "name": "Fire Nova",
+      "spellID": 1248008,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflicts 20 Fire damage to all players within 60 yds.",
+      "iconName": "spell_shaman_improvedfirenova"
+    },
+    {
+      "name": "Fireball",
+      "spellID": 1248131,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflicts Fire damage to an enemy.",
+      "iconName": "spell_fire_flamebolt"
+    }
+  ],
+  "247234": [
+    {
+      "name": "Shadow Bolt Volley",
+      "spellID": 9081,
+      "schoolMask": 32,
+      "fallbackDescription": "Hurls missiles of dark magic, inflicting Shadow damage to nearby enemies.",
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Nightmare Detonation",
+      "spellID": 1246362,
+      "schoolMask": 32,
+      "fallbackDescription": "Applies an aura that causes players to explode when it expires, dealing 50 Shadow damage to all nearby players and leaves a damaging pool.",
+      "iconName": "sha_ability_warrior_bloodnova_nightmare"
+    },
+    {
+      "name": "Crimson Wrest",
+      "spellID": 1246456,
+      "schoolMask": 1,
+      "iconName": "spell_shadow_felmending"
+    },
+    {
+      "name": "Fear",
+      "spellID": 1247087,
+      "schoolMask": 32,
+      "fallbackDescription": "Strikes fear in an enemy, causing it to flee in terror for 4 sec. Only 1 target can be feared at a time.",
+      "iconName": "spell_shadow_possession"
+    }
+  ],
+  "247264": [
+    {
+      "name": "Frost Armor",
+      "spellID": 12544,
+      "schoolMask": 16,
+      "fallbackDescription": "Encases the caster in a layer of frost that lasts 30 min. The thick ice increases armor by 12, slows melee attackers' movement to 25%, and increases the time between their attacks by 30%.",
+      "iconName": "spell_frost_frostarmor02"
+    }
+  ],
+  "247412": [
+    {
+      "name": "Shadow Bolt",
+      "spellID": 9613,
+      "schoolMask": 32,
+      "fallbackDescription": "Hurls a bolt of dark magic at an enemy, inflicting Shadow damage.",
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Curse of Agony",
+      "spellID": 14868,
+      "schoolMask": 32,
+      "fallbackDescription": "Curses an enemy with agony, inflicting Shadow damage every 3 sec. over 30 sec. Only one curse per warlock can be active on any one target.",
+      "iconName": "spell_shadow_curseofsargeras"
+    }
+  ],
+  "248041": [
+    {
+      "name": "Gore",
+      "spellID": 4102,
+      "schoolMask": 1,
+      "fallbackDescription": "Deals 279 damage to a target over 15 sec",
+      "iconName": "spell_shadow_vampiricaura"
+    },
+    {
+      "name": "Head Butt",
+      "spellID": 6730,
+      "schoolMask": 1,
+      "fallbackDescription": "Stuns an enemy, rendering it unable to move or attack for 2 sec.",
+      "iconName": "inv_gauntlets_05"
+    }
+  ],
+  "248464": [
+    {
+      "name": "Chilled",
+      "spellID": 6136,
+      "schoolMask": 16,
+      "fallbackDescription": "Movement slowed by 30% and time between attacks increased by 25%.",
+      "iconName": "spell_frost_frostarmor02"
+    },
+    {
+      "name": "Frost Armor",
+      "spellID": 12544,
+      "schoolMask": 16,
+      "fallbackDescription": "Encases the caster in a layer of frost that lasts 30 min. The thick ice increases armor by 12, slows melee attackers' movement to 25%, and increases the time between their attacks by 30%.",
+      "iconName": "spell_frost_frostarmor02"
+    },
+    {
+      "name": "Fireball",
+      "spellID": 20793,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflicts Fire damage to an enemy.",
+      "iconName": "spell_fire_flamebolt"
+    },
+    {
+      "name": "Summon Rumbler",
+      "spellID": 1246059,
+      "schoolMask": 1,
+      "iconName": "spell_shadow_sealofkings"
+    }
+  ],
+  "249224": [
+    {
+      "name": "Vicious Bite",
+      "spellID": 19319,
+      "schoolMask": 1,
+      "fallbackDescription": "Bites an enemy, inflicting Physical damage.",
+      "iconName": "ability_racial_cannibalize"
+    }
+  ],
+  "249229": [
+    {
+      "name": "Mortal Strike",
+      "spellID": 13737,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts 130% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by 50% for 5 sec.",
+      "iconName": "ability_warrior_savageblow"
+    },
+    {
+      "name": "Cleave",
+      "spellID": 15754,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts weapon damage plus 30 to an enemy and its nearest allies, affecting up to 3 targets.",
+      "iconName": "ability_warrior_cleave"
+    }
+  ],
+  "249235": [
+    {
+      "name": "Mark of the Wild",
+      "spellID": 1310503,
+      "schoolMask": 8,
+      "fallbackDescription": "Increases the friendly target's armor by 385, all attributes by 16 and all resistances by 27 for 30 min.",
+      "iconName": "spell_nature_regeneration"
+    }
+  ],
+  "249238": [
+    {
+      "name": "Thrash",
+      "spellID": 3391,
+      "schoolMask": 1,
+      "fallbackDescription": "Gives the caster 2 extra attacks.",
+      "iconName": "ability_ghoulfrenzy"
+    },
+    {
+      "name": "Fire Shield",
+      "spellID": 11968,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflicts 1 Fire damage to nearby enemies.",
+      "iconName": "spell_fire_immolation"
+    },
+    {
+      "name": "Immolation",
+      "spellID": 12744,
+      "schoolMask": 4,
+      "iconName": "spell_fire_immolation"
+    }
+  ],
+  "249490": [
+    {
+      "name": "Rend",
+      "spellID": 13443,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts Physical damage to an enemy every 3 sec. for 15 sec.",
+      "iconName": "ability_gouge"
+    },
+    {
+      "name": "Corrosive Venom Spit",
+      "spellID": 20629,
+      "schoolMask": 8,
+      "fallbackDescription": "Spits poison at an enemy, inflicting harm, reducing the target's armor, and causing additional Nature damage every 5 sec. for 10 sec.",
+      "iconName": "spell_nature_corrosivebreath"
+    },
+    {
+      "name": "Lightning Breath",
+      "spellID": 1270197,
+      "schoolMask": 8,
+      "fallbackDescription": "Breathes lightning at an enemy, inflicting Nature damage.",
+      "iconName": "spell_nature_lightning"
+    }
+  ],
+  "249491": [
+    {
+      "name": "Lightning Cloud",
+      "spellID": 6535,
+      "schoolMask": 8,
+      "fallbackDescription": "Creates a cloud of lightning that lasts 15 sec., blasting all enemies in a selected area for 28 to 32 Nature damage and inflicting 0 additional damage every 5.2 sec.",
+      "iconName": "spell_nature_callstorm"
+    },
+    {
+      "name": "Shock",
+      "spellID": 12553,
+      "schoolMask": 8,
+      "fallbackDescription": "Instantly throws a bolt of lightning at an enemy, inflicting Nature damage.",
+      "iconName": "spell_nature_wispheal"
+    },
+    {
+      "name": "Windblast",
+      "spellID": 1260576,
+      "schoolMask": 8,
+      "fallbackDescription": "Knocks back nearby enemies.",
+      "iconName": "spell_nature_earthbind"
+    },
+    {
+      "name": "Lightning Cloud",
+      "spellID": 1301404,
+      "schoolMask": 8,
+      "iconName": "spell_nature_callstorm"
+    }
+  ],
+  "250619": [
+    {
+      "name": "Poison",
+      "spellID": 744,
+      "schoolMask": 8,
+      "fallbackDescription": "Inflicts Nature damage to an enemy every 3 sec. for 30 sec.",
+      "iconName": "spell_nature_corrosivebreath"
+    },
+    {
+      "name": "Web Spin",
+      "spellID": 24600,
+      "schoolMask": 1,
+      "iconName": "spell_nature_earthbind"
+    }
+  ],
+  "250631": [
+    {
+      "name": "Chilled",
+      "spellID": 6136,
+      "schoolMask": 16,
+      "fallbackDescription": "Movement slowed by 30% and time between attacks increased by 25%.",
+      "iconName": "spell_frost_frostarmor02"
+    },
+    {
+      "name": "Frost Nova",
+      "spellID": 14907,
+      "schoolMask": 16,
+      "fallbackDescription": "Inflicts Frost damage to nearby enemies, immobilizing them for up to 8 sec.",
+      "iconName": "spell_frost_frostnova"
+    },
+    {
+      "name": "Life Drain",
+      "spellID": 1266011,
+      "schoolMask": 32,
+      "fallbackDescription": "Drains 50 health, transferring it to the caster.",
+      "iconName": "spell_shadow_lifedrain02"
+    }
+  ],
+  "250660": [
+    {
+      "name": "Trample",
+      "spellID": 5568,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 8 to nearby enemies.",
+      "iconName": "spell_nature_natureswrath"
+    },
+    {
+      "name": "Knockout",
+      "spellID": 17307,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 300 to an enemy, knocking it back and stunning it for 6 sec.",
+      "iconName": "inv_gauntlets_05"
+    },
+    {
+      "name": "Mind Blast",
+      "spellID": 1326990,
+      "schoolMask": 32,
+      "fallbackDescription": "Inflicts Shadow damage to an enemy, but causes a high amount of threat.",
+      "iconName": "spell_shadow_unholyfrenzy"
+    }
+  ],
+  "250874": [
+    {
+      "name": "Crazed Hunger",
+      "spellID": 3151,
+      "schoolMask": 1,
+      "fallbackDescription": "Increases the caster's attack speed by 30% for 6 sec.",
+      "iconName": "ability_racial_cannibalize"
+    },
+    {
+      "name": "Enrage",
+      "spellID": 8599,
+      "schoolMask": 1,
+      "iconName": "spell_shadow_unholyfrenzy"
+    },
+    {
+      "name": "Camp Benefits",
+      "spellID": 1229741,
+      "schoolMask": 1,
+      "iconName": "inv_camelot_camping_campbenefits"
+    }
+  ],
+  "250928": [
+    {
+      "name": "Ravage",
+      "spellID": 3242,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 3 to an enemy, stunning it for 2 sec.",
+      "iconName": "ability_ghoulfrenzy"
+    }
+  ],
+  "250936": [
+    {
+      "name": "Ravage",
+      "spellID": 3242,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 3 to an enemy, stunning it for 2 sec.",
+      "iconName": "ability_ghoulfrenzy"
+    },
+    {
+      "name": "Intimidating Shout",
+      "spellID": 19134,
+      "schoolMask": 1,
+      "fallbackDescription": "Shouts at an enemy, paralyzing it with terror for 8 sec. and causing all other nearby enemies to flee in fear.",
+      "iconName": "ability_golemthunderclap"
+    },
+    {
+      "name": "Intimidating Shout",
+      "spellID": 29544,
+      "schoolMask": 1,
+      "iconName": "ability_golemthunderclap"
+    }
+  ],
+  "251001": [
+    {
+      "name": "Camp Benefits",
+      "spellID": 1229741,
+      "schoolMask": 1,
+      "iconName": "inv_camelot_camping_campbenefits"
+    }
+  ],
+  "251115": [
+    {
+      "name": "Slam",
+      "spellID": 11430,
+      "schoolMask": 1,
+      "fallbackDescription": "Slams an enemy to the ground, inflicting Physical damage and stunning it for 2 sec.",
+      "iconName": "ability_warrior_shieldbash"
+    }
+  ],
+  "251199": [
+    {
+      "name": "Slam",
+      "spellID": 1253317,
+      "schoolMask": 1,
+      "fallbackDescription": "Slams an enemy to the ground, inflicting Physical damage and stunning it for 2 sec.",
+      "iconName": "ability_warrior_shieldbash"
+    }
+  ],
+  "251461": [
+    {
+      "name": "Chilling Breath",
+      "spellID": 1314794,
+      "schoolMask": 16,
+      "fallbackDescription": "Inflicts 150 Frost damage to enemies in a cone in front of the caster.",
+      "iconName": "spell_frost_chillingblast"
+    }
+  ],
+  "252457": [
+    {
+      "name": "Mortal Strike",
+      "spellID": 13737,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts 130% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by 50% for 5 sec.",
+      "iconName": "ability_warrior_savageblow"
+    },
+    {
+      "name": "Whirlwind",
+      "spellID": 15578,
+      "schoolMask": 1,
+      "iconName": "ability_whirlwind"
+    }
+  ],
+  "253274": [
+    {
+      "name": "Curse of Agony",
+      "spellID": 14868,
+      "schoolMask": 32,
+      "fallbackDescription": "Curses an enemy with agony, inflicting Shadow damage every 3 sec. over 30 sec. Only one curse per warlock can be active on any one target.",
+      "iconName": "spell_shadow_curseofsargeras"
+    },
+    {
+      "name": "Shadow Bolt Volley",
+      "spellID": 15245,
+      "schoolMask": 32,
+      "fallbackDescription": "Hurls missiles of dark magic, inflicting Shadow damage to nearby enemies.",
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Summon Undead Ravager",
+      "spellID": 18166,
+      "schoolMask": 1,
+      "fallbackDescription": "Summons an Undead Ravager to fight by your side.",
+      "iconName": "spell_shadow_raisedead"
+    },
+    {
+      "name": "Shadow Bolt",
+      "spellID": 20298,
+      "schoolMask": 32,
+      "fallbackDescription": "Hurls a bolt of dark magic at an enemy, inflicting Shadow damage.",
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Shadow Mend",
+      "spellID": 1263350,
+      "schoolMask": 2,
+      "fallbackDescription": "Calls upon Shadow magic to heal an ally.",
+      "iconName": "spell_shadow_shadowmend"
+    }
+  ],
+  "253283": [
+    {
+      "name": "Lacerate",
+      "spellID": 5422,
+      "schoolMask": 1,
+      "iconName": "spell_shadow_vampiricaura"
+    }
+  ],
+  "255391": [
+    {
+      "name": "Battle Shout",
+      "spellID": 9128,
+      "schoolMask": 1,
+      "fallbackDescription": "Increases the melee attack power of nearby party members by 4 for 2 min.",
+      "iconName": "ability_warrior_battleshout"
+    },
+    {
+      "name": "Mortal Strike",
+      "spellID": 16856,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts 200% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by 50% for 5 sec.",
+      "iconName": "ability_warrior_savageblow"
+    }
+  ],
+  "255669": [
+    {
+      "name": "Curse of Blood",
+      "spellID": 8282,
+      "schoolMask": 32,
+      "fallbackDescription": "Increases the Physical damage taken by an enemy by 1 for 10 min.",
+      "iconName": "spell_shadow_ritualofsacrifice"
+    }
+  ],
+  "255699": [
+    {
+      "name": "Cleave",
+      "spellID": 5532,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 10 to an enemy and its nearest ally.",
+      "iconName": "ability_warrior_cleave"
+    },
+    {
+      "name": "Battle Stance",
+      "spellID": 7165,
+      "schoolMask": 1,
+      "fallbackDescription": "Assumes a balanced combat stance that generates rage when the warrior is hit, as well as when the warrior strikes an opponent. Lasts until canceled.",
+      "iconName": "ability_warrior_offensivestance"
+    },
+    {
+      "name": "Hamstring",
+      "spellID": 9080,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts weapon damage plus 1 to an enemy, reducing its movement speed by 60% for 10 sec.",
+      "iconName": "ability_shockwave"
+    },
+    {
+      "name": "Apparition",
+      "spellID": 1266050,
+      "schoolMask": 32,
+      "iconName": "spell_magic_lesserinvisibilty"
+    }
+  ],
+  "255702": [
+    {
+      "name": "Thrash",
+      "spellID": 3391,
+      "schoolMask": 1,
+      "fallbackDescription": "Gives the caster 2 extra attacks.",
+      "iconName": "ability_ghoulfrenzy"
+    },
+    {
+      "name": "Flame Breath",
+      "spellID": 9573,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflicts 10 Fire damage to enemies in a cone in front of the caster.",
+      "iconName": "spell_fire_fire"
+    },
+    {
+      "name": "Fireball",
+      "spellID": 12466,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflicts Fire damage to an enemy.",
+      "iconName": "spell_fire_flamebolt"
+    },
+    {
+      "name": "Enrage",
+      "spellID": 15716,
+      "schoolMask": 1,
+      "fallbackDescription": "Increases the caster's attack speed by 30% and the Physical damage it deals by 1 for 2 min.",
+      "iconName": "spell_shadow_unholyfrenzy"
+    },
+    {
+      "name": "Flamestrike",
+      "spellID": 18399,
+      "schoolMask": 4,
+      "fallbackDescription": "Calls down a pillar of flame, burning all enemies in a selected area and inflicting additional damage every 2 sec. for 8 sec.",
+      "iconName": "spell_fire_selfdestruct"
+    },
+    {
+      "name": "Fear",
+      "spellID": 1271593,
+      "schoolMask": 32,
+      "iconName": "spell_shadow_possession"
+    },
+    {
+      "name": "Searing Scales",
+      "spellID": 1271604,
+      "schoolMask": 4,
+      "fallbackDescription": "The caster radiates heat, causing players within 100 yds to suffer 5 Fire damage every 3 sec for 18 sec.",
+      "iconName": "inv_misc_monsterscales_08"
+    },
+    {
+      "name": "Reveal Form",
+      "spellID": 1275847,
+      "schoolMask": 1,
+      "fallbackDescription": "The caster reveals their true form!",
+      "iconName": "spell_warrior_dragoncharge"
+    }
+  ],
+  "255771": [
+    {
+      "name": "Sneak",
+      "spellID": 22766,
+      "schoolMask": 1,
+      "fallbackDescription": "Puts the caster in stealth mode, but slows its movement by 50%. Lasts until cancelled.",
+      "iconName": "ability_stealth"
+    }
+  ],
+  "255833": [
+    {
+      "name": "Zephras Finale Convo Trigger",
+      "spellID": 1266395,
+      "schoolMask": 2,
+      "iconName": "spell_holy_holysmite"
+    },
+    {
+      "name": "Elemental Smite",
+      "spellID": 1266401,
+      "schoolMask": 1,
+      "iconName": "temp"
+    }
+  ],
+  "255906": [
+    {
+      "name": "Head Butt",
+      "spellID": 6730,
+      "schoolMask": 1,
+      "fallbackDescription": "Stuns an enemy, rendering it unable to move or attack for 2 sec.",
+      "iconName": "inv_gauntlets_05"
+    }
+  ],
+  "256035": [
+    {
+      "name": "Leech Poison",
+      "spellID": 3358,
+      "schoolMask": 8,
+      "fallbackDescription": "Drains 15 health from an enemy every 5 sec. over 40 sec., transferring it to the caster.",
+      "iconName": "spell_nature_nullifypoison"
+    }
+  ],
+  "256092": [
+    {
+      "name": "Lacerate",
+      "spellID": 5422,
+      "schoolMask": 1,
+      "iconName": "spell_shadow_vampiricaura"
+    }
+  ],
+  "256236": [
+    {
+      "name": "Rend",
+      "spellID": 12054,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts Physical damage to an enemy every 3 sec. for 15 sec.",
+      "iconName": "ability_gouge"
+    },
+    {
+      "name": "Drain Life",
+      "spellID": 17620,
+      "schoolMask": 32,
+      "fallbackDescription": "Drains 240 health from an enemy over 5 sec., transferring it to the caster.",
+      "iconName": "spell_shadow_lifedrain02"
+    }
+  ],
+  "256899": [
+    {
+      "name": "Shadow Bolt",
+      "spellID": 9613,
+      "schoolMask": 32,
+      "fallbackDescription": "Hurls a bolt of dark magic at an enemy, inflicting Shadow damage.",
+      "iconName": "spell_shadow_shadowbolt"
+    },
+    {
+      "name": "Strike",
+      "spellID": 11976,
+      "schoolMask": 1,
+      "fallbackDescription": "Strikes at an enemy, inflicting weapon damage plus 5.",
+      "iconName": "ability_rogue_ambush"
+    }
+  ],
+  "257001": [
+    {
+      "name": "Volatile Infection",
+      "spellID": 3584,
+      "schoolMask": 8,
+      "fallbackDescription": "Infects an enemy for 2 min., causing it to inflict 45 Nature damage to its nearby allies every 15 sec.",
+      "iconName": "spell_holy_harmundeadaura"
+    },
+    {
+      "name": "Rend",
+      "spellID": 1310243,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts Physical damage to an enemy every 3 sec. for 15 sec.",
+      "iconName": "ability_gouge"
+    }
+  ],
+  "257034": [
+    {
+      "name": "Sling Mud",
+      "spellID": 3650,
+      "schoolMask": 1,
+      "fallbackDescription": "Tosses mud into an enemy's eyes, reducing its chance to hit by 50% for 15 sec.",
+      "iconName": "spell_nature_sleep"
+    },
+    {
+      "name": "Shadow Bolt",
+      "spellID": 9613,
+      "schoolMask": 32,
+      "fallbackDescription": "Hurls a bolt of dark magic at an enemy, inflicting Shadow damage.",
+      "iconName": "spell_shadow_shadowbolt"
+    }
+  ],
+  "257250": [
+    {
+      "name": "Kick",
+      "spellID": 11978,
+      "schoolMask": 1,
+      "fallbackDescription": "Kicks an enemy for 2 damage, interrupting the spell being cast for 6 sec.",
+      "iconName": "ability_kick"
+    }
+  ],
+  "258032": [
+    {
+      "name": "Mark of Flames",
+      "spellID": 15128,
+      "schoolMask": 4,
+      "fallbackDescription": "Increases the Fire damage taken by an enemy by 1000 for 2 min.",
+      "iconName": "spell_fire_fireball"
+    },
+    {
+      "name": "Crimson Fury",
+      "spellID": 16843,
+      "schoolMask": 4,
+      "fallbackDescription": "Gives the caster 3 extra attacks and causes it to inflict additional Fire damage on each successful hit. Lasts 4 sec.",
+      "iconName": "spell_fire_incinerate"
+    },
+    {
+      "name": "Crimson Fury",
+      "spellID": 16844,
+      "schoolMask": 4,
+      "iconName": "spell_fire_incinerate"
+    },
+    {
+      "name": "Mark of Flames",
+      "spellID": 1331324,
+      "schoolMask": 4,
+      "fallbackDescription": "Increases the Fire damage taken by an enemy by 50 for 2 min.",
+      "iconName": "spell_fire_fireball"
+    }
+  ],
+  "258048": [
+    {
+      "name": "Battle Shout",
+      "spellID": 9128,
+      "schoolMask": 1,
+      "fallbackDescription": "Increases the melee attack power of nearby party members by 4 for 2 min.",
+      "iconName": "ability_warrior_battleshout"
+    },
+    {
+      "name": "Bloodlust",
+      "spellID": 21049,
+      "schoolMask": 8,
+      "fallbackDescription": "Increases an ally's attack speed by 30% for 30 sec.",
+      "iconName": "spell_nature_bloodlust"
+    },
+    {
+      "name": "Crush Armor",
+      "spellID": 22426,
+      "schoolMask": 1,
+      "fallbackDescription": "Bash at an enemy's armor, reducing it by 0 per Crush Armor. Can be applied up to 5 times. Lasts 30 sec.",
+      "iconName": "ability_warrior_decisivestrike"
+    }
+  ],
+  "258516": [
+    {
+      "name": "Wrath",
+      "spellID": 9739,
+      "schoolMask": 8,
+      "fallbackDescription": "Hurls a bolt of lightning at an enemy, inflicting Nature damage.",
+      "iconName": "spell_nature_lightning"
+    },
+    {
+      "name": "Regrowth",
+      "spellID": 22373,
+      "schoolMask": 8,
+      "fallbackDescription": "Heals an ally for a fixed amount, then heals additional damage every 3 sec. for 21 sec.",
+      "iconName": "spell_nature_resistnature"
+    }
+  ],
+  "258905": [
+    {
+      "name": "Monstrous Slam",
+      "spellID": 1282504,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts 70 Physical damage to all nearby players, stunning them for 5.2 sec.",
+      "iconName": "ability_smash"
+    },
+    {
+      "name": "Undying Oath",
+      "spellID": 1282511,
+      "schoolMask": 1,
+      "fallbackDescription": "Increases attack speed by 30% and heals the caster for 3% of maximum health every 5 sec.",
+      "iconName": "achievement_boss_trollgore"
+    },
+    {
+      "name": "Rotted Strike",
+      "spellID": 1282519,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts 47 to 53 Physical damage to nearby enemies, increasing the time between their attacks by 40% and slowing their movement by 40% for 10 sec.",
+      "iconName": "inv_weapon_hand_30"
+    }
+  ],
+  "258924": [
+    {
+      "name": "Cleave",
+      "spellID": 15284,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts weapon damage plus 10 to an enemy and its nearest allies, affecting up to 3 targets.",
+      "iconName": "ability_warrior_cleave"
+    },
+    {
+      "name": "Harpoon",
+      "spellID": 1282615,
+      "schoolMask": 1,
+      "fallbackDescription": "Var'taka throws his harpoon at a random player, inflicting 40 Physical damage and pulling them to his location.",
+      "iconName": "ability_hunter_harpoon"
+    },
+    {
+      "name": "Harpoon",
+      "spellID": 1282746,
+      "schoolMask": 1,
+      "iconName": "ability_hunter_harpoon"
+    }
+  ],
+  "258972": [
+    {
+      "name": "Enrage",
+      "spellID": 8599,
+      "schoolMask": 1,
+      "iconName": "spell_shadow_unholyfrenzy"
+    },
+    {
+      "name": "Strike",
+      "spellID": 12057,
+      "schoolMask": 1,
+      "fallbackDescription": "Strikes at an enemy, inflicting weapon damage plus 8.",
+      "iconName": "ability_rogue_ambush"
+    },
+    {
+      "name": "Rending Whirl",
+      "spellID": 1280011,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts 49 to 51 Physical damage to all players within 8 yds and an additional 13 Physical damage every 3 sec for 15 sec.",
+      "iconName": "ability_ironmaidens_whirlofblood"
+    },
+    {
+      "name": "Rending Whirl",
+      "spellID": 1296130,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts 49 to 51 Physical damage to all players within 8 yds and an additional 13 Physical damage every 3 sec for 15 sec.",
+      "iconName": "ability_ironmaidens_whirlofblood"
+    }
+  ],
+  "259012": [
+    {
+      "name": "Camp Benefits",
+      "spellID": 1229741,
+      "schoolMask": 1,
+      "iconName": "inv_camelot_camping_campbenefits"
+    }
+  ],
+  "259057": [
+    {
+      "name": "Charge",
+      "spellID": 22120,
+      "schoolMask": 1,
+      "fallbackDescription": "Charges an enemy, inflicting normal damage plus 0.",
+      "iconName": "ability_warrior_charge"
+    },
+    {
+      "name": "Bash",
+      "spellID": 1260650,
+      "schoolMask": 2,
+      "fallbackDescription": "Stuns an enemy, rendering it unable to move or attack for 3 sec.",
+      "iconName": "ability_warrior_decisivestrike"
+    }
+  ],
+  "259281": [
+    {
+      "name": "Battle Shout",
+      "spellID": 9128,
+      "schoolMask": 1,
+      "fallbackDescription": "Increases the melee attack power of nearby party members by 4 for 2 min.",
+      "iconName": "ability_warrior_battleshout"
+    },
+    {
+      "name": "Strike",
+      "spellID": 12057,
+      "schoolMask": 1,
+      "fallbackDescription": "Strikes at an enemy, inflicting weapon damage plus 8.",
+      "iconName": "ability_rogue_ambush"
+    },
+    {
+      "name": "Command: Kill!",
+      "spellID": 1282076,
+      "schoolMask": 1,
+      "fallbackDescription": "Commands Snarlfang and Terrorhowl to attack a random enemy for 10 sec.",
+      "iconName": "ability_fixated_state_red"
+    }
+  ],
+  "259585": [
+    {
+      "name": "Camp Benefits",
+      "spellID": 1229741,
+      "schoolMask": 1,
+      "iconName": "inv_camelot_camping_campbenefits"
+    }
+  ],
+  "260042": [
+    {
+      "name": "Embrine",
+      "spellID": 1282842,
+      "schoolMask": 8,
+      "fallbackDescription": "Conjures a bubble of water around a random nearby target, stunning them and causing them to drown over time.",
+      "iconName": "creatureportrait_bubble"
+    },
+    {
+      "name": "Waterbolt Volley",
+      "spellID": 1282860,
+      "schoolMask": 16,
+      "fallbackDescription": "Inflicts Frost damage to nearby enemies.",
+      "iconName": "ability_mage_waterjet"
+    }
+  ],
+  "260202": [
+    {
+      "name": "Poisoned Blood",
+      "spellID": 1283027,
+      "schoolMask": 1,
+      "fallbackDescription": "Increases damage taken from all sources by 20%.",
+      "iconName": "ability_creature_poison_06"
+    },
+    {
+      "name": "Bloodbolt",
+      "spellID": 1283034,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts Physical damage to an enemy.",
+      "iconName": "inv_10_elementalcombinedfoozles_blood"
+    }
+  ],
+  "260243": [
+    {
+      "name": "Deluge",
+      "spellID": 1283233,
+      "schoolMask": 1,
+      "iconName": "spell_fire_bluerainoffire"
+    },
+    {
+      "name": "Deluge",
+      "spellID": 1283239,
+      "schoolMask": 16,
+      "fallbackDescription": "Inflicts 5 Frost damage to the target enemy.",
+      "iconName": "spell_fire_bluerainoffire"
+    },
+    {
+      "name": "Drench",
+      "spellID": 1283250,
+      "schoolMask": 16,
+      "fallbackDescription": "Inflicts 40 Frost damage to the target.",
+      "iconName": "ability_mage_waterjet"
+    },
+    {
+      "name": "Drain Blood",
+      "spellID": 1283266,
+      "schoolMask": 1,
+      "fallbackDescription": "Drains 10 health every 1 sec from the target, transferring it to the caster over 6 sec.",
+      "iconName": "ability_ironmaidens_bloodritual"
+    },
+    {
+      "name": "Transform",
+      "spellID": 1283295,
+      "schoolMask": 1,
+      "fallbackDescription": "Transforms the caster into a serpent and heals them completely.",
+      "iconName": "inv_giantsnake_green"
+    },
+    {
+      "name": "Poison Bolt Volley",
+      "spellID": 1283313,
+      "schoolMask": 8,
+      "fallbackDescription": "Shoots poison at an enemy, inflicting Nature damage, then additional damage every 2 sec. for 20 sec.",
+      "iconName": "spell_nature_corrosivebreath"
+    },
+    {
+      "name": "Fatal Bite",
+      "spellID": 1283327,
+      "schoolMask": 1,
+      "fallbackDescription": "Drains 40 health from an enemy, healing the caster for up to twice that amount.",
+      "iconName": "ability_backstab"
+    },
+    {
+      "name": "Fear",
+      "spellID": 1313471,
+      "schoolMask": 32,
+      "fallbackDescription": "Strikes fear in an enemy, causing it to flee in terror for 4 sec. Only 1 target can be feared at a time.",
+      "iconName": "spell_shadow_possession"
+    }
+  ],
+  "260325": [
+    {
+      "name": "Rend",
+      "spellID": 13445,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts Physical damage to an enemy every 3 sec. for 15 sec.",
+      "iconName": "ability_gouge"
+    },
+    {
+      "name": "Terrifying Roar",
+      "spellID": 14100,
+      "schoolMask": 1,
+      "fallbackDescription": "Causes nearby enemies to flee in fear for 5 sec.",
+      "iconName": "ability_devour"
+    },
+    {
+      "name": "Enrage",
+      "spellID": 1284435,
+      "schoolMask": 1,
+      "iconName": "spell_shadow_unholyfrenzy"
+    }
+  ],
+  "260326": [
+    {
+      "name": "Thunderclap",
+      "spellID": 8078,
+      "schoolMask": 8,
+      "fallbackDescription": "Inflicts 24 to 26 Nature damage to nearby enemies, increasing the time between their attacks by 33% and slowing their movement by 40% for 10 sec.",
+      "iconName": "spell_nature_thunderclap"
+    },
+    {
+      "name": "Arcing Smash",
+      "spellID": 8374,
+      "schoolMask": 1,
+      "fallbackDescription": "Lashes out in a vicious arc, inflicting damage to enemies in a cone in front of the caster.",
+      "iconName": "ability_warrior_cleave"
+    },
+    {
+      "name": "Knock Away",
+      "spellID": 10101,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 30 to an enemy and knocks it back.",
+      "iconName": "inv_gauntlets_05"
+    },
+    {
+      "name": "War Stomp",
+      "spellID": 11876,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 23 to nearby enemies, knocking them back and stunning them for 5 sec.",
+      "iconName": "ability_bullrush"
+    },
+    {
+      "name": "Stasis",
+      "spellID": 1284450,
+      "schoolMask": 1,
+      "iconName": "inv_trinket_80_titan02c"
+    }
+  ],
+  "260383": [
+    {
+      "name": "Strike",
+      "spellID": 11976,
+      "schoolMask": 1,
+      "fallbackDescription": "Strikes at an enemy, inflicting weapon damage plus 5.",
+      "iconName": "ability_rogue_ambush"
+    },
+    {
+      "name": "Cleave",
+      "spellID": 15496,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts weapon damage plus 10 to an enemy and its nearest ally.",
+      "iconName": "ability_warrior_cleave"
+    },
+    {
+      "name": "Camp Benefits",
+      "spellID": 1229741,
+      "schoolMask": 1,
+      "iconName": "inv_camelot_camping_campbenefits"
+    }
+  ],
+  "260396": [
+    {
+      "name": "Shock",
+      "spellID": 2607,
+      "schoolMask": 8,
+      "fallbackDescription": "Instantly throws a bolt of lightning at the target for 28 to 30 damage.",
+      "iconName": "spell_nature_wispheal"
+    },
+    {
+      "name": "Lightning Bolt",
+      "spellID": 9532,
+      "schoolMask": 8,
+      "fallbackDescription": "Blasts an enemy with lightning, inflicting Nature damage.",
+      "iconName": "spell_nature_lightning"
+    }
+  ],
+  "260429": [
+    {
+      "name": "Shoot",
+      "spellID": 6660,
+      "schoolMask": 1,
+      "fallbackDescription": "Shoots at an enemy, inflicting Physical damage.",
+      "iconName": "ability_marksmanship"
+    }
+  ],
+  "260626": [
+    {
+      "name": "Camp Benefits",
+      "spellID": 1229741,
+      "schoolMask": 1,
+      "iconName": "inv_camelot_camping_campbenefits"
+    }
+  ],
+  "260803": [
+    {
+      "name": "Poison",
+      "spellID": 744,
+      "schoolMask": 8,
+      "fallbackDescription": "Inflicts Nature damage to an enemy every 3 sec. for 30 sec.",
+      "iconName": "spell_nature_corrosivebreath"
+    }
+  ],
+  "260808": [
+    {
+      "name": "Wild Regeneration",
+      "spellID": 9616,
+      "schoolMask": 8,
+      "fallbackDescription": "Heals the caster for 23 to 37 damage every 2 sec. for 20 sec.",
+      "iconName": "spell_nature_rejuvenation"
+    },
+    {
+      "name": "Intense Heat",
+      "spellID": 1309071,
+      "schoolMask": 4,
+      "iconName": "spell_fire_immolation"
+    },
+    {
+      "name": "Intense Heat",
+      "spellID": 1309072,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflicts 11 to 13 Fire damage every 2 sec to units within 5 yds.",
+      "iconName": "spell_fire_immolation"
+    },
+    {
+      "name": "Entangling Roots",
+      "spellID": 1316480,
+      "schoolMask": 8,
+      "fallbackDescription": "Entangles nearby enemies in roots, inflicting 12 Nature damage every 3 sec and immobilizing them for up to 15 sec.",
+      "iconName": "spell_nature_stranglevines"
+    }
+  ],
+  "260826": [
+    {
+      "name": "Stealth",
+      "spellID": 1784,
+      "schoolMask": 1,
+      "fallbackDescription": "Allows the rogue to sneak around, but reduces your speed by 50%.  Lasts until cancelled.",
+      "iconName": "ability_stealth"
+    },
+    {
+      "name": "Backstab",
+      "spellID": 7159,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 10 to an enemy, but only if attacking from behind.",
+      "iconName": "ability_backstab"
+    },
+    {
+      "name": "Sinister Strike",
+      "spellID": 19472,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 1 to an enemy.",
+      "iconName": "spell_shadow_ritualofsacrifice"
+    }
+  ],
+  "261770": [
+    {
+      "name": "Frost Nova",
+      "spellID": 11831,
+      "schoolMask": 16,
+      "fallbackDescription": "Inflicts Frost damage to nearby enemies, immobilizing them for up to 8 sec.",
+      "iconName": "spell_frost_frostnova"
+    }
+  ],
+  "261812": [
+    {
+      "name": "Lightning Cloud",
+      "spellID": 6535,
+      "schoolMask": 8,
+      "fallbackDescription": "Creates a cloud of lightning that lasts 15 sec., blasting all enemies in a selected area for 28 to 32 Nature damage and inflicting 0 additional damage every 5.2 sec.",
+      "iconName": "spell_nature_callstorm"
+    },
+    {
+      "name": "Thunderclap",
+      "spellID": 8078,
+      "schoolMask": 8,
+      "fallbackDescription": "Inflicts 24 to 26 Nature damage to nearby enemies, increasing the time between their attacks by 33% and slowing their movement by 40% for 10 sec.",
+      "iconName": "spell_nature_thunderclap"
+    },
+    {
+      "name": "Shock",
+      "spellID": 12553,
+      "schoolMask": 8,
+      "fallbackDescription": "Instantly throws a bolt of lightning at an enemy, inflicting Nature damage.",
+      "iconName": "spell_nature_wispheal"
+    },
+    {
+      "name": "Lightning Cloud",
+      "spellID": 1301404,
+      "schoolMask": 8,
+      "iconName": "spell_nature_callstorm"
+    },
+    {
+      "name": "Chain Lightning",
+      "spellID": 1310513,
+      "schoolMask": 8,
+      "fallbackDescription": "Strikes an enemy with a lightning bolt that arcs to another nearby enemy. The spell affects up to 4 targets, causing Nature damage to each.",
+      "iconName": "spell_nature_chainlightning"
+    }
+  ],
+  "261974": [
+    {
+      "name": "Roar",
+      "spellID": 1310251,
+      "schoolMask": 1,
+      "iconName": "trade_engineering"
+    },
+    {
+      "name": "Radiating Heat",
+      "spellID": 1310267,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflicts 12 Fire damage every 2 sec to units within 7 yds.",
+      "iconName": "spell_fire_immolation"
+    },
+    {
+      "name": "Conflagration",
+      "spellID": 1310512,
+      "schoolMask": 4,
+      "fallbackDescription": "Sets an enemy aflame, inflicting 1200 Fire damage over 4 sec and sending it into a state of panic. While the target is affected, the flames periodically scorch its nearby allies for 300 damage as well.",
+      "iconName": "spell_fire_incinerate"
+    }
+  ],
+  "261993": [
+    {
+      "name": "Shock",
+      "spellID": 12553,
+      "schoolMask": 8,
+      "fallbackDescription": "Instantly throws a bolt of lightning at an enemy, inflicting Nature damage.",
+      "iconName": "spell_nature_wispheal"
+    }
+  ],
+  "262127": [
+    {
+      "name": "Tail Lash",
+      "spellID": 1287872,
+      "schoolMask": 1,
+      "fallbackDescription": "Swipes at the target with a heavy tail, inflicting Physical damage.",
+      "iconName": "ability_racial_tailswipe"
+    },
+    {
+      "name": "Trihorn Charge",
+      "spellID": 1287876,
+      "schoolMask": 1,
+      "fallbackDescription": "Charge at the target, inflicting 65% melee damage as Physical and knocking them back.",
+      "iconName": "ability_warrior_bullrush"
+    },
+    {
+      "name": "Trihorn Charge",
+      "spellID": 1287879,
+      "schoolMask": 1,
+      "fallbackDescription": "Charge at the target, inflicting 65% melee damage as Physical and knocking them back.",
+      "iconName": "ability_warrior_bullrush"
+    },
+    {
+      "name": "Puncture",
+      "spellID": 1287886,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts 15% melee damage as Physical and increases the damage taken from Puncture by 10% for 30 sec. This effect stacks.",
+      "iconName": "ability_warrior_shieldbreak"
+    }
+  ],
+  "262716": [
+    {
+      "name": "Strike",
+      "spellID": 12057,
+      "schoolMask": 1,
+      "fallbackDescription": "Strikes at an enemy, inflicting weapon damage plus 8.",
+      "iconName": "ability_rogue_ambush"
+    },
+    {
+      "name": "Cleave",
+      "spellID": 15663,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts weapon damage plus 15 to an enemy and its nearest allies, affecting up to 3 targets.",
+      "iconName": "ability_warrior_cleave"
+    }
+  ],
+  "263757": [
+    {
+      "name": "Camp Benefits",
+      "spellID": 1229741,
+      "schoolMask": 1,
+      "iconName": "inv_camelot_camping_campbenefits"
+    }
+  ],
+  "263886": [
+    {
+      "name": "Waterbolt",
+      "spellID": 1290978,
+      "schoolMask": 16,
+      "fallbackDescription": "Launches a bolt of frost at the enemy, causing [26.2 / 100 * (13.828124 + 0.018012 * 60 + 0.044141 * 60 * 60)] to [33.8 / 100 * (13.828124 + 0.018012 * 60 + 0.044141 * 60 * 60)] Frost damage.",
+      "iconName": "spell_frost_frostbolt"
+    },
+    {
+      "name": "Freeze Water",
+      "spellID": 1290980,
+      "schoolMask": 16,
+      "iconName": "spell_hunter_icetrap"
+    },
+    {
+      "name": "Freeze Water",
+      "spellID": 1290983,
+      "schoolMask": 16,
+      "fallbackDescription": "Inflicts 10 Frost damage to all enemies within 0 yds, slowing their movement, attack, and spell casting speeds by 5%.",
+      "iconName": "spell_hunter_icetrap"
+    }
+  ],
+  "263935": [
+    {
+      "name": "Threatening Growl",
+      "spellID": 5781,
+      "schoolMask": 1,
+      "fallbackDescription": "Reduces an enemy's Strength by 5 and Agility by 7 for 30 sec.",
+      "iconName": "ability_racial_cannibalize"
+    },
+    {
+      "name": "Rend",
+      "spellID": 13443,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts Physical damage to an enemy every 3 sec. for 15 sec.",
+      "iconName": "ability_gouge"
+    }
+  ],
+  "264082": [
+    {
+      "name": "Poison",
+      "spellID": 744,
+      "schoolMask": 8,
+      "fallbackDescription": "Inflicts Nature damage to an enemy every 3 sec. for 30 sec.",
+      "iconName": "spell_nature_corrosivebreath"
+    },
+    {
+      "name": "Web",
+      "spellID": 745,
+      "schoolMask": 1,
+      "fallbackDescription": "Casts a web over an enemy, immobilizing it for 10 sec.",
+      "iconName": "ability_ensnare"
+    },
+    {
+      "name": "Necrotic Poison",
+      "spellID": 1291932,
+      "schoolMask": 8,
+      "iconName": "ability_creature_poison_03"
+    }
+  ],
+  "264177": [
+    {
+      "name": "Throw Dynamite",
+      "spellID": 1291692,
+      "schoolMask": 4,
+      "fallbackDescription": "Inflicts 26 to 34 Fire damage to all enemies in a selected area.",
+      "iconName": "spell_fire_selfdestruct"
+    }
+  ],
+  "265701": [
+    {
+      "name": "Hammer of Justice",
+      "spellID": 13005,
+      "schoolMask": 2,
+      "fallbackDescription": "Stuns an enemy, rendering it unable to move or attack for 4 sec.",
+      "iconName": "spell_holy_sealofmight"
+    },
+    {
+      "name": "Holy Strike",
+      "spellID": 1280354,
+      "schoolMask": 2,
+      "fallbackDescription": "Consecrates the caster's weapon, inflicting 12 to 18 additional damage on its next attack. All damage inflicted is based on Holy magic.",
+      "iconName": "ability_thunderbolt"
+    }
+  ],
+  "266852": [
+    {
+      "name": "Chained Bolt",
+      "spellID": 6254,
+      "schoolMask": 8,
+      "fallbackDescription": "Strikes an enemy with a lightning bolt that arcs to another nearby enemy. The spell affects up to 3 targets, causing 30 Nature damage to each.",
+      "iconName": "spell_nature_chainlightning"
+    },
+    {
+      "name": "Thunderclap",
+      "spellID": 8078,
+      "schoolMask": 8,
+      "fallbackDescription": "Inflicts 24 to 26 Nature damage to nearby enemies, increasing the time between their attacks by 33% and slowing their movement by 40% for 10 sec.",
+      "iconName": "spell_nature_thunderclap"
+    }
+  ],
+  "266862": [
+    {
+      "name": "Enrage",
+      "spellID": 3019,
+      "schoolMask": 64,
+      "fallbackDescription": "Increases the Physical damage dealt by the caster by 22 for 15 sec.",
+      "iconName": "spell_shadow_unholyfrenzy"
+    }
+  ],
+  "268423": [
+    {
+      "name": "Rain of Fire",
+      "spellID": 20754,
+      "schoolMask": 4,
+      "fallbackDescription": "Calls down a molten rain, burning all enemies in a selected area for 6 Fire damage every 3 sec. for 9 sec.",
+      "iconName": "spell_shadow_rainoffire"
+    },
+    {
+      "name": "Immolate",
+      "spellID": 20787,
+      "schoolMask": 4,
+      "fallbackDescription": "Burns an enemy, then inflicts additional Fire damage every 3 sec. for 21 sec.",
+      "iconName": "spell_fire_immolation"
+    }
+  ],
+  "268530": [
+    {
+      "name": "Rushing Charge",
+      "spellID": 6268,
+      "schoolMask": 1,
+      "fallbackDescription": "Increases the caster's movement speed by 120% for 3 sec. and causes it to inflict an additional 190 damage on its first attack.",
+      "iconName": "ability_warstomp"
+    }
+  ],
+  "269111": [
+    {
+      "name": "Lightning Bolt",
+      "spellID": 9532,
+      "schoolMask": 8,
+      "fallbackDescription": "Blasts an enemy with lightning, inflicting Nature damage.",
+      "iconName": "spell_nature_lightning"
+    },
+    {
+      "name": "Earth Shock",
+      "spellID": 13281,
+      "schoolMask": 8,
+      "fallbackDescription": "Shocks an enemy with concussive force, inflicting Nature damage and interrupting the spell being cast for 2 sec.",
+      "iconName": "spell_nature_earthshock"
+    }
+  ],
+  "269151": [
+    {
+      "name": "Blind",
+      "spellID": 1303286,
+      "schoolMask": 1,
+      "fallbackDescription": "Completely unable to see, due to a blindfold covering her eyes, reducing her chance to hit with attacks by 80%.",
+      "iconName": "inv_helm_armor_pirateeyepatch_b_01_lightbrown"
+    }
+  ],
+  "269213": [
+    {
+      "name": "Earthquake",
+      "spellID": 424,
+      "schoolMask": 8,
+      "iconName": "spell_nature_earthquake"
+    },
+    {
+      "name": "Earthquake",
+      "spellID": 1348,
+      "schoolMask": 1,
+      "iconName": "spell_nature_earthquake"
+    },
+    {
+      "name": "Cleave",
+      "spellID": 15584,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 30 to an enemy and its nearest allies, affecting up to 3 targets.",
+      "iconName": "ability_warrior_cleave"
+    }
+  ],
+  "269756": [
+    {
+      "name": "Lightning Bolt",
+      "spellID": 12167,
+      "schoolMask": 8,
+      "fallbackDescription": "Blasts an enemy with lightning, inflicting Nature damage.",
+      "iconName": "spell_nature_lightning"
+    },
+    {
+      "name": "Thunderclap",
+      "spellID": 15548,
+      "schoolMask": 8,
+      "fallbackDescription": "Inflicts 35 to 39 Nature damage to nearby enemies, increasing the time between their attacks by 33% and slowing their movement by 40% for 10 sec.",
+      "iconName": "spell_nature_thunderclap"
+    },
+    {
+      "name": "Earth Shock",
+      "spellID": 25025,
+      "schoolMask": 8,
+      "fallbackDescription": "Shocks an enemy with concussive force, inflicting Nature damage and interrupting the spell being cast for 2 sec.",
+      "iconName": "spell_nature_earthshock"
+    }
+  ],
+  "270294": [
+    {
+      "name": "Frostbolt",
+      "spellID": 15043,
+      "schoolMask": 16,
+      "fallbackDescription": "Inflicts Frost damage to an enemy and reduces its movement speed for 4 sec.",
+      "iconName": "spell_frost_frostbolt02"
+    },
+    {
+      "name": "Frost Nova",
+      "spellID": 15531,
+      "schoolMask": 16,
+      "fallbackDescription": "Inflicts Frost damage to nearby enemies, immobilizing them for up to 8 sec.",
+      "iconName": "spell_frost_frostnova"
+    }
+  ],
+  "270589": [
+    {
+      "name": "Contagion of Rot",
+      "spellID": 7102,
+      "schoolMask": 32,
+      "fallbackDescription": "Increases the time betwen an enemy's attacks by 33% and its casting by 25%, as well as adding 5% chance to spread the contagion to an ally when hit. Lasts 4 min.",
+      "iconName": "spell_shadow_callofbone"
+    }
+  ],
+  "270892": [
+    {
+      "name": "Stone Skin",
+      "spellID": 5810,
+      "schoolMask": 1,
+      "iconName": "ability_golemthunderclap"
+    },
+    {
+      "name": "Lock Down",
+      "spellID": 9576,
+      "schoolMask": 1,
+      "fallbackDescription": "Immobilizes the caster and increases the Physical damage it deals by 50 for 10 sec.",
+      "iconName": "inv_gizmo_01"
+    }
+  ],
+  "271334": [
+    {
+      "name": "Infected Wound",
+      "spellID": 3427,
+      "schoolMask": 8,
+      "fallbackDescription": "Increases the Physical damage taken by an enemy by 21 for 5 min.",
+      "iconName": "spell_nature_nullifydisease"
+    }
+  ],
+  "271336": [
+    {
+      "name": "Lash",
+      "spellID": 6607,
+      "schoolMask": 1,
+      "fallbackDescription": "Stuns an enemy for 2 sec. and has a chance to disarm.",
+      "iconName": "ability_criticalstrike"
+    }
+  ],
+  "271587": [
+    {
+      "name": "Battle Roar",
+      "spellID": 6507,
+      "schoolMask": 1,
+      "fallbackDescription": "Increases the Physical damage dealt by nearby party members by 5 for 1 min.",
+      "iconName": "ability_racial_bloodrage"
+    },
+    {
+      "name": "Rejuvenation",
+      "spellID": 1308568,
+      "schoolMask": 8,
+      "fallbackDescription": "Heals an ally every 3 sec. for 12 sec.",
+      "iconName": "spell_nature_rejuvenation"
+    }
+  ],
+  "271866": [
+    {
+      "name": "Camp Benefits",
+      "spellID": 1229741,
+      "schoolMask": 1,
+      "iconName": "inv_camelot_camping_campbenefits"
+    }
+  ],
+  "272273": [
+    {
+      "name": "Shoot",
+      "spellID": 6660,
+      "schoolMask": 1,
+      "fallbackDescription": "Shoots at an enemy, inflicting Physical damage.",
+      "iconName": "ability_marksmanship"
+    }
+  ],
+  "272284": [
+    {
+      "name": "Cleave",
+      "spellID": 5532,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 10 to an enemy and its nearest ally.",
+      "iconName": "ability_warrior_cleave"
+    },
+    {
+      "name": "Mortal Strike",
+      "spellID": 16856,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts 200% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by 50% for 5 sec.",
+      "iconName": "ability_warrior_savageblow"
+    },
+    {
+      "name": "Piercing Howl",
+      "spellID": 23600,
+      "schoolMask": 1,
+      "fallbackDescription": "Causes all enemies near the warrior to be dazed for 6 sec.",
+      "iconName": "spell_shadow_deathscream"
+    }
+  ],
+  "272291": [
+    {
+      "name": "Shield Slam",
+      "spellID": 8242,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts 20 damage to an enemy, stunning it for 2 sec.",
+      "iconName": "ability_warrior_shieldbash"
+    }
+  ],
+  "272401": [
+    {
+      "name": "Sonic Burst",
+      "spellID": 8281,
+      "schoolMask": 1,
+      "fallbackDescription": "Inflicts normal damage plus 3 on nearby enemies, preventing them from spellcasting for 10 sec.",
+      "iconName": "spell_shadow_teleport"
+    }
+  ],
+  "276101": [
+    {
+      "name": "Deafening Screech",
+      "spellID": 3589,
+      "schoolMask": 32,
+      "fallbackDescription": "Silences nearby enemies, preventing them from casting spells for 8 sec.",
+      "iconName": "spell_shadow_auraofdarkness"
+    }
+  ],
+  "276246": [
+    {
+      "name": "Blood Tap",
+      "spellID": 7122,
+      "schoolMask": 32,
+      "fallbackDescription": "Drains 20 health from an enemy, healing the caster for up to twice that amount.",
+      "iconName": "ability_racial_cannibalize"
+    }
+  ],
+  "277645": [
+    {
+      "name": "Infected Bite",
+      "spellID": 7367,
+      "schoolMask": 8,
+      "fallbackDescription": "Inflicts 15 Nature damage to an enemy every 10 sec. and increases the Physical damage it takes by 5 for 3 min.",
+      "iconName": "spell_shadow_callofbone"
+    }
+  ],
+  "278305": [
+    {
+      "name": "Camp Benefits",
+      "spellID": 1229741,
+      "schoolMask": 1,
+      "iconName": "inv_camelot_camping_campbenefits"
     }
   ]
 }

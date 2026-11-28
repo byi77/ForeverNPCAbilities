@@ -57,6 +57,28 @@ py tools\update_wowhead_abilities.py --input new-npcs.txt --dry-run
 
 Successful imports are cached in `Database\wowhead_abilities.json` and written to the generated `Database\wowheadAbilities.lua`. The generated file is loaded by the addon and is separate from `Abilities.lua`, so manual entries are preserved. `--dry-run` previews the import without changing either file; `--headed` opens Chromium visibly if you need to inspect or troubleshoot a page. Wowhead can change its page structure or restrict automated access (for example, return HTTP 403); the importer reports an error instead of silently recording incomplete data. It does not attempt to bypass access restrictions.
 
+### Import saved spell pages
+
+The [NPC abilities listing](https://www.wowhead.com/forever/spells/npc-abilities) can help find spells, but it does not identify their NPC users and may show only a subset of its results. Open a spell from the listing and save its page as HTML from your browser. If the page has a **Used by NPC** table, the importer can add those NPC-to-spell associations without overwriting existing imports or manual abilities:
+
+```powershell
+py tools\update_wowhead_abilities.py --spell-html "C:\path\to\saved-spell.htm" --dry-run
+py tools\update_wowhead_abilities.py --spell-html "C:\path\to\saved-spell.htm"
+```
+
+`--spell-html` also accepts a folder of saved spell pages or can be repeated. Pages without a usable **Used by NPC** table and tables marked as truncated are rejected; save only pages whose data you have permission to reuse. Saved spell pages do not require Playwright or network access. The listing itself is not a spell page and cannot be imported with this option.
+
+### Import an NPC scraper export
+
+To merge a JSON export containing `npcs`, each with an `id`, `ability_count`, `abilities`, and optional `gatherer_data`, run:
+
+```powershell
+py tools\update_wowhead_abilities.py --npc-json "C:\path\to\wow_forever_npcs.json" --dry-run
+py tools\update_wowhead_abilities.py --npc-json "C:\path\to\wow_forever_npcs.json"
+```
+
+The importer preserves existing abilities, skips Dazed, and adds available spell schools, icons, and descriptions as fallbacks when existing data or the game client cannot provide them. Descriptions containing unresolved spell references are skipped. Empty NPC records do not remove existing abilities. NPC names are not needed by the addon: it matches NPCs by ID and uses the game client's name.
+
 
 ## Debug
 

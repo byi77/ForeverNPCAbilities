@@ -554,15 +554,24 @@ local function appendAbilities(tooltip, tooltipData)
                 description = getSpellDescription(spellID)
             end
         end
+        if type(description) ~= "string" or description == "" then
+            description = metadata.fallbackDescription
+        end
+        local texture = getSpellTexture(spellID)
+        if not texture and type(metadata.iconName) == "string" and metadata.iconName ~= "" then
+            texture = "Interface\\Icons\\" .. metadata.iconName
+        end
+        local spellSchool = metadata.spellSchool or getSpellSchool(spellID)
+            or schoolNameFromMask(metadata.schoolMask)
         if not existing then
             existing = {
                 name = name,
                 spellID = spellID,
                 description = description,
-                texture = getSpellTexture(spellID),
+                texture = texture,
                 range = metadata.range,
                 castTime = metadata.castTime,
-                spellSchool = metadata.spellSchool or getSpellSchool(spellID),
+                spellSchool = spellSchool,
                 dispelType = metadata.dispelType or (effectData and effectData.dispel_type),
                 mechanic = metadata.mechanic or (effectData and effectData.mechanic),
             }
@@ -571,10 +580,10 @@ local function appendAbilities(tooltip, tooltipData)
         else
             existing.description = existing.description or description
             existing.spellID = existing.spellID or spellID
-            existing.texture = existing.texture or getSpellTexture(spellID)
+            existing.texture = existing.texture or texture
             existing.range = existing.range or metadata.range
             existing.castTime = existing.castTime or metadata.castTime
-            existing.spellSchool = existing.spellSchool or metadata.spellSchool or getSpellSchool(spellID)
+            existing.spellSchool = existing.spellSchool or spellSchool
             existing.dispelType = existing.dispelType or metadata.dispelType or (effectData and effectData.dispel_type)
             existing.mechanic = existing.mechanic or metadata.mechanic or (effectData and effectData.mechanic)
         end
@@ -874,7 +883,12 @@ eventFrame:SetScript("OnEvent", function(_, _, loadedAddon)
         database.colors = {}
     end
     migrateDefaultAbilityColors(database.colors)
-    if database.detailDisplayMode ~= "KEY" and database.detailDisplayMode ~= "NEVER" then
+    if database.detailDisplayMode == "NEVER" then
+        for _, key in ipairs({"range", "castTime", "spellSchool", "dispelType"}) do
+            database.details[key] = false
+        end
+        database.detailDisplayMode = "ALWAYS"
+    elseif database.detailDisplayMode ~= "KEY" then
         database.detailDisplayMode = "ALWAYS"
     end
     if database.detailLayout ~= "INLINE" and database.detailLayout ~= "UNDER" then

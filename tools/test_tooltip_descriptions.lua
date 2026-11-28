@@ -43,6 +43,8 @@ ForeverNPCAbilitiesDB = {
     },
     alwaysShowDescriptions = true,
     abilityIconBorderStyle = "NONE",
+    detailDisplayMode = "NEVER",
+    details = {range = true, castTime = true, spellSchool = true, dispelType = true},
 }
 ForeverNPCAbilitiesSpellData = {
     en = {
@@ -67,8 +69,8 @@ local addon = {
     State = {},
     Abilities = {
         [262397] = {
-            {name = "Bundled", spellID = 1},
-            {name = "Client", spellID = 2},
+            {name = "Bundled", spellID = 1, fallbackDescription = "Unused bundled fallback"},
+            {name = "Client", spellID = 2, fallbackDescription = "Unused client fallback"},
             {name = "Explicit", spellID = 3, description = "Explicit description"},
             {name = "Unavailable", spellID = 4},
             {name = "Empty", spellID = 6, description = ""},
@@ -87,9 +89,30 @@ for _, frame in ipairs(frames) do
     end
 end
 
+assert(ForeverNPCAbilitiesDB.detailDisplayMode == "ALWAYS")
+for _, key in ipairs({"range", "castTime", "spellSchool", "dispelType"}) do
+    assert(ForeverNPCAbilitiesDB.details[key] == false)
+end
+ForeverNPCAbilitiesDB.detailDisplayMode = "KEY"
+ForeverNPCAbilitiesDB.details.range = true
+for _, frame in ipairs(frames) do
+    if frame.events.ADDON_LOADED then
+        frame.scripts.OnEvent(frame, "ADDON_LOADED", "ForeverNPCAbilities")
+    end
+end
+assert(ForeverNPCAbilitiesDB.detailDisplayMode == "KEY" and ForeverNPCAbilitiesDB.details.range)
+ForeverNPCAbilitiesDB.details.range = false
+
 local function hasLine(expected)
     for _, line in ipairs(lines) do
         if line == expected then return true end
+    end
+    return false
+end
+
+local function hasAbility(expected)
+    for _, line in ipairs(lines) do
+        if line == expected or line:match("|t (.+)$") == expected then return true end
     end
     return false
 end
@@ -102,12 +125,28 @@ assert(hasLine("Classic description"))
 assert(hasLine("Empty fallback description"))
 assert(not hasLine("Bundled override"))
 assert(not hasLine("Client override"))
+assert(not hasLine("Unused bundled fallback"))
+assert(not hasLine("Unused client fallback"))
 assert(hasLine("Unavailable"))
 assert(not hasLine("Dazed"))
 assert(not hasLine("dAzEd"))
 assert(not hasLine("Localized daze"))
 assert(hasLine("Piercing Howl"))
 assert(hasLine("Observed ability"))
+
+addon.Abilities[262397][#addon.Abilities[262397] + 1] = {
+    name = "Imported", spellID = 99999, fallbackDescription = "Imported description",
+    iconName = "spell_fire_fire", schoolMask = 12,
+}
+ForeverNPCAbilitiesDB.details.spellSchool = true
+ForeverNPCAbilitiesDB.detailDisplayMode = "ALWAYS"
+ForeverNPCAbilitiesDB.detailLayout = "UNDER"
+lines = {}
+hooks.OnTooltipSetUnit(GameTooltip)
+assert(hasLine("Imported description"))
+assert(hasLine("|TInterface\\Icons\\spell_fire_fire:16:16:0:0:64:64:4:60:4:60|t Imported"))
+assert(hasLine("Spell school: Fire/Nature"))
+ForeverNPCAbilitiesDB.details.spellSchool = false
 
 lines = {}
 ForeverNPCAbilitiesDB.alwaysShowDescriptions = false
@@ -129,10 +168,19 @@ assert(hasLine("Empty fallback description"))
 
 local manualAddon = {}
 assert(loadfile("Abilities.lua"))("ForeverNPCAbilities", manualAddon)
+assert(manualAddon.Abilities[254560][1].name == "Curse of Agony")
+assert(manualAddon.Abilities[254560][1].spellID == 14868)
+addon.Abilities[254560] = manualAddon.Abilities[254560]
+assert(loadfile("Database/Abilities/enUS.lua"))()
+currentNpcID = 254560
+lines = {}
+hooks.OnTooltipSetUnit(GameTooltip)
+assert(hasLine("Curse of Agony"))
+assert(hasLine(ForeverNPCAbilitiesSpellData.en[14868].description))
+
 assert(manualAddon.Abilities[256798][1].name == "Flame Shock")
 assert(manualAddon.Abilities[256798][1].spellID == 15039)
 addon.Abilities[256798] = manualAddon.Abilities[256798]
-assert(loadfile("Database/Abilities/enUS.lua"))()
 currentNpcID = 256798
 lines = {}
 hooks.OnTooltipSetUnit(GameTooltip)
@@ -165,6 +213,10 @@ assert(not hasLine("Dazed"))
 
 local generatedAddon = {Abilities = {}}
 assert(loadfile("Database/wowheadAbilities.lua"))("ForeverNPCAbilities", generatedAddon)
+local mergedAddon = {Abilities = {[259758] = {{name = "Manual", spellID = 1}}}}
+assert(loadfile("Database/wowheadAbilities.lua"))("ForeverNPCAbilities", mergedAddon)
+assert(mergedAddon.Abilities[259758][1].name == "Manual")
+assert(mergedAddon.Abilities[259758][3].name == "Smash")
 assert(generatedAddon.Abilities[259758][2].name == "Smash")
 assert(generatedAddon.Abilities[259758][3].name == "War Stomp")
 assert(generatedAddon.Abilities[259758][4].name == "Shoot")
@@ -173,9 +225,9 @@ addon.Abilities[259758] = generatedAddon.Abilities[259758]
 currentNpcID = 259758
 lines = {}
 hooks.OnTooltipSetUnit(GameTooltip)
-assert(hasLine("Smash"))
-assert(hasLine("War Stomp"))
-assert(hasLine("Shoot"))
+assert(hasAbility("Smash"))
+assert(hasAbility("War Stomp"))
+assert(hasAbility("Shoot"))
 assert(not hasLine("Dazed"))
 
 assert(manualAddon.Abilities[257017][1].name == "Tendon Rip")

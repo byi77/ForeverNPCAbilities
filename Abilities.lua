@@ -1,6 +1,9 @@
 local _, addon = ...
 
 addon.Abilities = {
+    [254560] = {
+        { name = "Curse of Agony", spellID = 14868 },
+    },
     [256749] = {
         { name = "Enrage", spellID = 8599 },
     },
