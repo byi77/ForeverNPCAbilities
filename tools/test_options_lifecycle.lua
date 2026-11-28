@@ -205,6 +205,8 @@ ForeverNPCAbilitiesDB = {
     colors = {name = {r = 0.3, g = 0.4, b = 0.5}},
 }
 
+function GetLocale() return "enUS" end
+assert(loadfile("Locales.lua"))("ForeverNPCAbilities", addon)
 assert(loadfile("Options.lua"))("ForeverNPCAbilities", addon)
 
 local function findByText(text)

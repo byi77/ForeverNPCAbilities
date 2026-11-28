@@ -1,4 +1,5 @@
 local addonName, addon = ...
+local L = addon.L
 local descriptionKeyBinding = "CLICK ForeverNPCAbilitiesDescriptionKeyButton:LeftButton"
 local defaultSpellIconSize = 16
 local minimumSpellIconSize = 8
@@ -30,15 +31,15 @@ local dispelBorderAtlases = {
 
 local abilityIconBorderStyles = {
     NONE = {
-        label = "None",
+        label = L["None"],
     },
     QUICKSLOT = {
-        label = "Quickslot frame",
+        label = L["Quickslot frame"],
         texture = "Interface\\Buttons\\UI-Quickslot2",
         scale = 64 / 37,
     },
     AURA_ICON_FRAME = {
-        label = "Aura frame",
+        label = L["Aura frame"],
         atlas = "ui-debuff-border-default-noicon",
         previewAtlas = "ui-debuff-border-default-noicon",
         dispelAtlases = {
@@ -52,7 +53,7 @@ local abilityIconBorderStyles = {
         tint = false,
     },
     MATCH_DISPEL_FRAME = {
-        label = "Aura icon frame",
+        label = L["Aura icon frame"],
         atlas = "ui-debuff-border-default-noicon",
         previewAtlas = dispelBorderAtlases.curse.withIcon,
         dispelAtlases = {
@@ -304,13 +305,13 @@ local function schoolNameFromMask(mask)
     end
 
     local schools = {
-        {mask = 1, name = "Physical"},
-        {mask = 2, name = "Holy"},
-        {mask = 4, name = "Fire"},
-        {mask = 8, name = "Nature"},
-        {mask = 16, name = "Frost"},
-        {mask = 32, name = "Shadow"},
-        {mask = 64, name = "Arcane"},
+        {mask = 1, name = L["Physical"]},
+        {mask = 2, name = L["Holy"]},
+        {mask = 4, name = L["Fire"]},
+        {mask = 8, name = L["Nature"]},
+        {mask = 16, name = L["Frost"]},
+        {mask = 32, name = L["Shadow"]},
+        {mask = 64, name = L["Arcane"]},
     }
     local names = {}
     for _, school in ipairs(schools) do
@@ -339,10 +340,19 @@ local function getSpellEffectData(spellID)
     return englishSpells and englishSpells[spellID]
 end
 
+local function getGermanSpell(spellID)
+    local germanSpells = addon.isGerman and ForeverNPCAbilitiesSpellData and ForeverNPCAbilitiesSpellData.de
+    return germanSpells and spellID and germanSpells[tonumber(spellID)]
+end
+
 local function getAbilityNameColorKey(ability)
     local mechanic = type(ability.mechanic) == "string" and string.lower(ability.mechanic) or ""
     local description = type(ability.description) == "string" and string.lower(ability.description) or ""
-    if mechanic == "bleeding" or description:find("bleed", 1, true) then
+    if mechanic == "bleeding"
+        or description:find("bleed", 1, true)
+        or description:find("blutung", 1, true)
+        or description:find("blutet", 1, true)
+    then
         return "physical"
     end
 
@@ -375,13 +385,17 @@ local function getDescriptionKeyLabel()
 
     local key1, key2 = GetBindingKey(descriptionKeyBinding)
     if key1 and key2 then
-        return formatBinding(key1) .. " or " .. formatBinding(key2)
+        return formatBinding(key1) .. L[" or "] .. formatBinding(key2)
     end
     local key = key1 or key2
     return key and formatBinding(key) or nil
 end
 
 local function formatInlineDetail(value)
+    local localized = addon.LocalizeDetail(value, true)
+    if localized then
+        return localized
+    end
     return tostring(value):gsub("%a+", function(word)
         local unit = string.lower(word)
         if unit == "yard" or unit == "yards" then
@@ -391,6 +405,10 @@ local function formatInlineDetail(value)
         end
         return word
     end):gsub("%s+$", "")
+end
+
+local function localizeDetail(value)
+    return addon.LocalizeDetail(value) or value
 end
 
 local function addAbilityLine(tooltip, ability)
@@ -408,28 +426,28 @@ local function addAbilityLine(tooltip, ability)
             if database.detailLayout == "INLINE" then
                 inlineDetails[#inlineDetails + 1] = formatInlineDetail(ability.range)
             else
-                underneathDetails[#underneathDetails + 1] = "Range: " .. ability.range
+                underneathDetails[#underneathDetails + 1] = L["Range: "] .. localizeDetail(ability.range)
             end
         end
         if details.castTime and ability.castTime and ability.castTime ~= "" then
             if database.detailLayout == "INLINE" then
                 inlineDetails[#inlineDetails + 1] = formatInlineDetail(ability.castTime)
             else
-                underneathDetails[#underneathDetails + 1] = "Cast time: " .. ability.castTime
+                underneathDetails[#underneathDetails + 1] = L["Cast time: "] .. localizeDetail(ability.castTime)
             end
         end
         if details.spellSchool and ability.spellSchool and ability.spellSchool ~= "" then
             if database.detailLayout == "INLINE" then
                 inlineDetails[#inlineDetails + 1] = ability.spellSchool
             else
-                underneathDetails[#underneathDetails + 1] = "Spell school: " .. ability.spellSchool
+                underneathDetails[#underneathDetails + 1] = L["Spell school: "] .. ability.spellSchool
             end
         end
         if details.dispelType and ability.dispelType and ability.dispelType ~= "" then
             if database.detailLayout == "INLINE" then
-                inlineDetails[#inlineDetails + 1] = ability.dispelType
+                inlineDetails[#inlineDetails + 1] = localizeDetail(ability.dispelType)
             else
-                underneathDetails[#underneathDetails + 1] = "Dispel type: " .. ability.dispelType
+                underneathDetails[#underneathDetails + 1] = L["Dispel type: "] .. localizeDetail(ability.dispelType)
             end
         end
     end
@@ -548,6 +566,21 @@ local function appendAbilities(tooltip, tooltipData)
         local existing = knownNames[normalizedName]
         metadata = metadata or {}
         local effectData = getSpellEffectData(spellID)
+        local germanSpell = getGermanSpell(spellID)
+        if germanSpell then
+            -- English name/description stay the fallback; prefer the client's
+            -- own German text over bundled English when no German one is bundled.
+            local englishName = name
+            name = germanSpell.name or name
+            normalizedName = string.lower(name)
+            existing = knownNames[normalizedName] or knownNames[string.lower(englishName)]
+            description = germanSpell.description or getSpellDescription(spellID) or description
+        elseif addon.isGerman and spellID then
+            local clientDescription = getSpellDescription(spellID)
+            if clientDescription then
+                description = clientDescription
+            end
+        end
         if type(description) ~= "string" or description == "" then
             description = effectData and effectData.description
             if type(description) ~= "string" or description == "" then
@@ -634,7 +667,7 @@ local function appendAbilities(tooltip, tooltipData)
     if hasKnownAbilities then
         if not database.hideKnownAbilitiesLine then
             local detailsR, detailsG, detailsB = getAbilityColor("details")
-            tooltip:AddLine("Known abilities:", detailsR, detailsG, detailsB, true)
+            tooltip:AddLine(L["Known abilities:"], detailsR, detailsG, detailsB, true)
         end
         for _, ability in ipairs(knownAbilities) do
             addAbilityLine(tooltip, ability)
@@ -692,7 +725,7 @@ local function appendAbilities(tooltip, tooltipData)
         table.sort(newObservedSpells, function(left, right)
             return left.name < right.name
         end)
-        tooltip:AddLine("Observed in combat", 1, 0.82, 0)
+        tooltip:AddLine(L["Observed in combat"], 1, 0.82, 0)
         for _, ability in ipairs(newObservedSpells) do
             addAbilityLine(tooltip, ability)
         end
@@ -710,7 +743,7 @@ local function appendAbilities(tooltip, tooltipData)
         and not state.descriptionKeyDown
         and getDescriptionKeyLabel()
     if hasAbilities and descriptionKey then
-        tooltip:AddLine("(" .. descriptionKey .. " for details)", 0.8, 0.8, 0.8, true)
+        tooltip:AddLine(string.format(L["(%s for details)"], descriptionKey), 0.8, 0.8, 0.8, true)
     end
 
     if hasAbilities then

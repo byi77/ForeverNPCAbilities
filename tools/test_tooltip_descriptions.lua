@@ -82,6 +82,8 @@ local addon = {
     },
 }
 
+function GetLocale() return "enUS" end
+assert(loadfile("Locales.lua"))("ForeverNPCAbilities", addon)
 assert(loadfile("Core.lua"))("ForeverNPCAbilities", addon)
 for _, frame in ipairs(frames) do
     if frame.events.ADDON_LOADED then

@@ -1,14 +1,17 @@
 ## Interface: 16001
 ## Title: Forever NPC Abilities
 ## Notes: Shows known abilities in NPC tooltips.
+## Notes-deDE: Zeigt bekannte Fähigkeiten im NPC-Tooltip.
 ## Version: 1.6.0
 ## SavedVariables: ForeverNPCAbilitiesDB
 ## IconTexture: Interface\AddOns\ForeverNPCAbilities\icon.tga
 
+Locales.lua
 Abilities.lua
 Database/wowheadAbilities.lua
 Database/abilities.lua
 Database/Abilities/enUS.lua
+Database/Abilities/deDE.lua
 Database/spellSchools.lua
 Database/wagoSpells.lua
 Database/npcs.lua
